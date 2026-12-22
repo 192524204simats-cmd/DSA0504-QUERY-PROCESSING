@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,City,Product_Category,Product_Name,Quantity,Unit_Price,Discount_Percent,Payment_Mode,Order_Status,Total_Amount
+ORD10001,2025-01-11,CUST1006,Customer_189,HYDERABAD,Home,Mixer,4,299.0,10,Credit Card,Delivered,1076.4
+ORD10002,2025-04-08,CUST1109,Customer_170,Hyderabad,Books,Python Basics,5,299.0,5,Credit Card,Shipped,1420.25
+ORD10003,2025-03-12,CUST1121,Customer_209,Salem,Electronics,Laptop,4,45999.0,15,Cash,Delivered,156396.6
+ORD10004,2025-12-30,CUST1010,Customer_79,Trichy,Home,Cookware Set,4,2499.0,0,Credit Card,Pending,9996.0
+ORD10005,2025-02-27,CUST1091,Customer_146,Trichy,Home,Lamp,3,199.0,5,debit card,Delivered,567.15
+ORD10006,2025-10-17,CUST1181,Customer_151,HYDERABAD,Books,Database Systems,5,4999.0,0,UPI,Cancelled,24995.0
+ORD10007,2025-09-08,CUST1232,Customer_182,Chennai,Electronics,Smart Watch,1,499.0,5,Credit Card,Returned,474.05
+ORD10008,2025-10-03,CUST1214,Customer_243,Coimbatore,Electronics,Tablet,2,1499.0,5,Net Banking,Delivered,2848.1
+ORD10009,2025-02-19,CUST1172,Customer_30,Trichy,Home,Cookware Set,4,12999.0,20,Debit Card,Delivered,41596.8
+ORD10010,2025-12-24,CUST1022,Customer_250,Trichy,Fashion,Shoes,2,1499.0,15,Net Banking,Delivered,2548.3
+ORD10011,2025-08-04,CUST1241,Customer_98,Madurai,Home,Cookware Set,1,12999.0,15,Debit Card,Delivered,11049.15
+ORD10012,2025-02-21,CUST1027,Customer_58,Bengaluru,Home,Chair,2,2499.0,5,Credit Card,Delivered,4748.1
+ORD10013,2025-09-28,CUST1234,Customer_196,Trichy,Home,Bedsheet,1,12999.0,10,UPI,Shipped,11699.1
+ORD10014,2025-03-25,CUST1110,Customer_67,Coimbatore,Home,Cookware Set,3,299.0,10,Net Banking,Delivered,807.3
+ORD10015,2025-10-20,CUST1056,Customer_71,Bengaluru,Books,Python Basics,4,4999.0,0,Debit Card,Delivered,19996.0
+ORD10016,2025-05-06,CUST1025,Customer_248,Bengaluru,Electronics,Mobile,1,4999.0,0,Cash,Shipped,4999.0
+ORD10017,2025-10-23,CUST1152,Customer_146,Salem,Books,Data Science,2,299.0,20,0,Delivered,478.4
+ORD10018,2025-03-13,CUST1053,Customer_106,Salem,Books,Data Science,4,799.0,5,UPI,Delivered,3036.2
+ORD10019,2025-10-23,CUST1028,Customer_7,Salem,Books,Machine Learning,3,2499.0,0,Credit Card,Delivered,7497.0
+ORD10020,2025-08-24,CUST1210,Customer_40,Salem,Home,Cookware Set,4,799.0,0,Cash,Shipped,3196.0
+ORD10021,2025-02-25,CUST1096,Customer_70,Madurai,Fashion,Handbag,1,799.0,25,UPI,Delivered,599.25
+ORD10022,2025-12-26,CUST1163,Customer_214,Trichy,Electronics,Laptop,3,1499.0,5,Cash,Cancelled,4272.15
+ORD10023,2025-04-20,CUST1013,Customer_250,Salem,Fashion,T-Shirt,2,45999.0,20,Credit Card,Delivered,73598.4
+ORD10024,2025-07-11,CUST1077,Customer_193,Hyderabad,Books,Data Science,3,1499.0,0,Debit Card,Delivered,4497.0
+ORD10025,2025-04-03,CUST1034,Customer_68,Chennai,Books,Python Basics,3,45999.0,20,Credit Card,Delivered,110397.6
+ORD10026,2025-12-16,CUST1029,Customer_238,Salem,Fashion,Shoes,5,499.0,15,Credit Card,Delivered,2120.75
+ORD10027,2025-02-25,CUST1091,Customer_49,Trichy,Fashion,Handbag,3,12999.0,20,Credit Card,Delivered,31197.6
+ORD10028,2025-03-01,CUST1016,Customer_52,Salem,Fashion,Jeans,3,45999.0,10,Net Banking,Delivered,124197.3
+ORD10029,2025-05-18,CUST1194,Customer_114,Madurai,Books,Python Basics,4,299.0,10,Cash,Delivered,1076.4
+ORD10030,2025-02-08,CUST1207,0,Coimbatore,Books,Machine Learning,2,1499.0,20,Cash,Delivered,2398.4
+ORD10031,2025-01-28,CUST1237,Customer_29,Coimbatore,Electronics,Headphones,4,2499.0,10,Cash,Delivered,8996.4
+ORD10032,2025-02-18,CUST1157,Customer_149,Trichy,Electronics,Laptop,4,12999.0,15,Net Banking,Shipped,44196.6
+ORD10033,2025-05-05,CUST1243,Customer_218,Hyderabad,Books,Database Systems,1,499.0,5,Debit Card,Delivered,474.05
+ORD10034,2025-01-13,CUST1092,Customer_78,Coimbatore,Fashion,T-Shirt,4,45999.0,10,Credit Card,Delivered,165596.4
+ORD10035,2025-02-05,CUST1172,Customer_9,Coimbatore,Fashion,Jeans,5,499.0,10,Debit Card,Pending,2245.5
+ORD10036,2025-04-11,CUST1078,Customer_175,Chennai,Electronics,Laptop,5,2499.0,20,Net Banking,Delivered,9996.0
+ORD10037,2025-10-09,CUST1109,Customer_76,Trichy,Books,Machine Learning,1,799.0,15,Cash,Pending,679.15
+ORD10038,2025-03-27,CUST1247,Customer_42,Hyderabad,Electronics,Laptop,2,4999.0,5,Credit Card,Delivered,9498.1
+ORD10039,2025-01-04,CUST1216,Customer_179,Trichy,Electronics,Tablet,2,2499.0,20,UPI,Delivered,3998.4
+ORD10040,2025-08-11,CUST1178,Customer_184,Coimbatore,Home,Lamp,4,999.0,20,UPI,Cancelled,3196.8
+ORD10041,2025-12-04,CUST1101,Customer_179,Coimbatore,Home,Mixer,4,2499.0,25,Debit Card,Delivered,7497.0
+ORD10042,2025-06-15,CUST1105,Customer_198,Coimbatore,Home,Cookware Set,4,499.0,15,Cash,Pending,1696.6
+ORD10043,2025-12-10,CUST1046,0,Bengaluru,Fashion,Handbag,2,299.0,5,UPI,Delivered,568.1
+ORD10044,2025-10-05,CUST1180,Customer_20,Madurai,Books,Machine Learning,3,1499.0,15,Debit Card,Shipped,3822.45
+ORD10045,2025-05-10,CUST1063,Customer_216,Salem,Books,Database Systems,5,299.0,5,Net Banking,Cancelled,1420.25
+ORD10046,2025-01-31,CUST1245,Customer_155,Madurai,Books,Database Systems,3,499.0,15,Debit Card,Delivered,1272.45
+ORD10047,2025-01-11,CUST1243,Customer_166,Trichy,Books,Database Systems,3,1499.0,20,Debit Card,Pending,3597.6
+ORD10048,2025-10-29,CUST1249,Customer_72,Chennai,Home,Cookware Set,2,999.0,20,debit card,Delivered,1598.4
+ORD10049,2025-04-06,CUST1165,Customer_65,Salem,Fashion,Jeans,3,4999.0,0,Credit Card,Delivered,14997.0
+ORD10050,2025-07-09,CUST1063,Customer_182,Chennai,Fashion,Jeans,1,12999.0,10,Debit Card,Delivered,11699.1
+ORD10051,2025-07-11,CUST1086,Customer_241,Hyderabad,Home,Bedsheet,4,499.0,25,Debit Card,Cancelled,1497.0
+ORD10052,2025-09-23,CUST1216,Customer_113,Bengaluru,Fashion,T-Shirt,1,45999.0,15,Credit Card,Delivered,39099.15
+ORD10053,2025-05-08,CUST1233,Customer_24,Trichy,Home,Cookware Set,5,499.0,25,Credit Card,Delivered,1871.25
+ORD10054,2025-08-26,CUST1006,Customer_128,BENGALURU,Books,Python Basics,4,499.0,0,Net Banking,Cancelled,1996.0
+ORD10055,2025-12-21,CUST1021,Customer_175,Trichy,Home,Mixer,3,1499.0,10,Cash,Shipped,4047.3
+ORD10056,2025-04-22,CUST1080,Customer_199,Chennai,Books,Machine Learning,5,199.0,15,UPI,Delivered,845.75
+ORD10057,2025-11-12,CUST1209,Customer_83,Chennai,Books,Database Systems,4,2499.0,5,UPI,Delivered,9496.2
+ORD10058,2025-12-09,CUST1240,Customer_214,Chennai,Electronics,Tablet,3,199.0,10,Debit Card,Delivered,537.3
+ORD10059,2025-05-25,CUST1168,Customer_63,Trichy,Home,Lamp,1,999.0,20,Net Banking,Delivered,799.2
+ORD10060,2025-03-06,CUST1073,Customer_185,Coimbatore,Electronics,Laptop,4,45999.0,0,Debit Card,Delivered,183996.0
+ORD10061,2025-09-04,CUST1137,Customer_183,Chennai,Home,Mixer,3,4999.0,10,UPI,Shipped,13497.3
+ORD10062,2025-08-11,CUST1184,Customer_60,Bengaluru,Home,Chair,1,799.0,10,Credit Card,Delivered,719.1
+ORD10063,2025-11-09,CUST1134,Customer_99,Hyderabad,Electronics,Smart Watch,5,999.0,20,Cash,Pending,3996.0
+ORD10064,2025-04-16,CUST1239,Customer_62,Salem,Electronics,Mobile,5,799.0,15,Net Banking,Pending,3395.75
+ORD10065,2025-06-30,CUST1124,Customer_30,Trichy,Home,Chair,5,799.0,5,Credit Card,Delivered,3795.25
+ORD10066,2025-07-03,CUST1049,Customer_221,Bengaluru,Fashion,Jeans,5,4999.0,20,Cash,Delivered,19996.0
+ORD10067,2025-08-14,CUST1229,Customer_22,Madurai,Books,Machine Learning,2,299.0,5,Net Banking,Delivered,568.1
+ORD10068,2025-09-22,CUST1218,Customer_203,Hyderabad,Electronics,Headphones,4,199.0,15,Net Banking,Delivered,676.6
+ORD10069,2025-10-05,CUST1051,Customer_212,Madurai,Books,Data Science,4,499.0,10,UPI,Shipped,1796.4
+ORD10070,2025-03-30,CUST1160,Customer_126,Salem,Fashion,Jacket,2,12999.0,5,Credit Card,Delivered,24698.1
+ORD10071,2025-06-25,CUST1000,Customer_157,Coimbatore,Fashion,T-Shirt,3,799.0,0,Net Banking,Delivered,2397.0
+ORD10072,2025-01-18,CUST1235,Customer_243,Chennai,Fashion,Jacket,3,45999.0,0,Net Banking,Delivered,137997.0
+ORD10073,2025-04-16,CUST1180,Customer_169,Trichy,Electronics,Tablet,5,999.0,20,Cash,Delivered,3996.0
+ORD10074,2025-09-28,CUST1187,Customer_42,Bengaluru,Fashion,Shoes,1,299.0,15,UPI,Delivered,254.15
+ORD10075,2025-11-15,CUST1161,Customer_98,Chennai,Electronics,Laptop,3,799.0,20,Debit Card,Delivered,1917.6
+ORD10076,2025-06-16,CUST1003,Customer_193,Bengaluru,Fashion,T-Shirt,1,299.0,20,UPI,Delivered,239.2
+ORD10077,2025-01-13,CUST1144,Customer_31,Trichy,Books,Database Systems,4,299.0,25,Debit Card,Delivered,897.0
+ORD10078,2025-12-03,CUST1131,Customer_158,Madurai,Books,Database Systems,1,799.0,20,Credit Card,Pending,639.2
+ORD10079,2025-02-01,CUST1170,Customer_112,Chennai,Home,Chair,4,1499.0,25,Credit Card,Pending,4497.0
+ORD10080,2025-02-09,CUST1245,Customer_146,Salem,Books,Machine Learning,2,2499.0,0,Net Banking,Delivered,4998.0
+ORD10081,2025-05-28,CUST1217,Customer_247,Coimbatore,Home,Bedsheet,2,45999.0,0,Credit Card,Delivered,91998.0
+ORD10082,2025-08-06,CUST1003,Customer_122,Salem,Books,Novel,5,499.0,20,Net Banking,Delivered,1996.0
+ORD10083,2025-08-07,CUST1000,Customer_17,Coimbatore,Electronics,Mobile,3,499.0,0,UPI,Delivered,1497.0
+ORD10084,2025-03-23,CUST1070,Customer_38,Hyderabad,Books,Data Science,5,45999.0,15,Credit Card,Delivered,195495.75
+ORD10085,2025-11-29,CUST1221,Customer_142,Bengaluru,Home,Chair,4,1499.0,25,UPI,Delivered,4497.0
+ORD10086,2025-07-27,CUST1177,Customer_215,Chennai,Home,Chair,5,499.0,25,UPI,Delivered,1871.25
+ORD10087,2025-07-20,CUST1200,Customer_217,Chennai,Fashion,Shoes,1,299.0,20,Credit Card,Delivered,239.2
+ORD10088,2025-11-28,CUST1188,Customer_207,Hyderabad,Electronics,Headphones,4,4999.0,0,UPI,Delivered,19996.0
+ORD10089,2025-02-07,CUST1034,Customer_110,COIMBATORE,Books,Data Science,2,999.0,5,0,Delivered,1898.1
+ORD10090,2025-07-30,CUST1007,Customer_184,Madurai,Fashion,Jacket,3,199.0,25,Credit Card,Shipped,447.75
+ORD10091,2025-11-23,CUST1151,Customer_22,Trichy,Books,Python Basics,4,499.0,20,Credit Card,Delivered,1596.8
+ORD10092,2025-09-06,CUST1210,Customer_195,Salem,Books,Python Basics,4,45999.0,20,Debit Card,Delivered,147196.8
+ORD10093,2025-08-15,CUST1035,Customer_56,Hyderabad,Fashion,Jacket,1,4999.0,15,UPI,Delivered,4249.15
+ORD10094,2025-02-17,CUST1177,Customer_119,Bengaluru,Fashion,Jeans,3,799.0,10,Cash,Cancelled,2157.3
+ORD10095,2025-01-18,CUST1243,Customer_147,Hyderabad,Fashion,Shoes,2,0.0,10,Credit Card,Cancelled,4498.2
+ORD10096,2025-10-22,CUST1122,Customer_57,Salem,Fashion,T-Shirt,4,45999.0,25,UPI,Shipped,137997.0
+ORD10097,2025-07-15,CUST1042,Customer_172,Salem,Fashion,Handbag,4,299.0,15,Net Banking,Delivered,1016.6
+ORD10098,2025-07-06,CUST1026,Customer_226,Bengaluru,Books,Database Systems,1,2499.0,15,Credit Card,Delivered,2124.15
+ORD10099,2025-12-11,CUST1031,Customer_35,Bengaluru,Fashion,Jacket,5,999.0,15,Credit Card,Pending,4245.75
+ORD10100,2025-08-12,CUST1077,Customer_114,Chennai,Electronics,Mobile,2,999.0,25,Cash,Delivered,1498.5
+ORD10101,2025-11-14,CUST1120,Customer_125,Salem,Home,Mixer,3,1499.0,10,Debit Card,Delivered,4047.3
+ORD10102,2025-12-31,CUST1145,Customer_129,Trichy,Fashion,Jeans,4,12999.0,15,Debit Card,Pending,44196.6
+ORD10103,2025-12-03,CUST1155,Customer_52,Trichy,Fashion,T-Shirt,4,1499.0,0,Credit Card,Delivered,5996.0
+ORD10104,2025-08-17,CUST1156,Customer_85,Coimbatore,Books,Novel,2,4999.0,20,UPI,Delivered,7998.4
+ORD10105,2025-03-18,CUST1015,Customer_221,Hyderabad,Fashion,Jacket,5,2499.0,20,Net Banking,Delivered,9996.0
+ORD10106,2025-07-07,CUST1098,Customer_198,Bengaluru,Fashion,Handbag,4,12999.0,5,Net Banking,Delivered,49396.2
+ORD10107,2025-12-12,CUST1046,Customer_165,Chennai,Fashion,Jeans,2,799.0,5,UPI,Delivered,1518.1
+ORD10108,2025-09-27,CUST1186,Customer_65,Trichy,Books,Database Systems,1,299.0,25,Credit Card,Shipped,224.25
+ORD10109,2025-04-05,CUST1030,Customer_179,Madurai,Fashion,Jeans,5,2499.0,25,Net Banking,Shipped,9371.25
+ORD10110,2025-11-06,CUST1003,Customer_129,Chennai,Home,Cookware Set,3,1499.0,20,Debit Card,Delivered,3597.6
+ORD10111,2025-05-12,CUST1164,Customer_219,Chennai,Books,Machine Learning,4,199.0,0,UPI,Cancelled,796.0
+ORD10112,2025-02-08,CUST1016,Customer_21,Trichy,Home,Bedsheet,2,12999.0,10,Cash,Delivered,23398.2
+ORD10113,2025-03-13,CUST1038,Customer_181,Madurai,Books,Machine Learning,1,12999.0,10,Credit Card,Delivered,11699.1
+ORD10114,2025-10-08,CUST1047,Customer_16,Coimbatore,Fashion,Shoes,3,299.0,25,UPI,Pending,672.75
+ORD10115,2025-11-29,CUST1173,Customer_236,Trichy,Home,Mixer,2,499.0,0,net banking,Pending,998.0
+ORD10116,2025-06-09,CUST1217,Customer_123,Madurai,Books,Machine Learning,2,999.0,25,Credit Card,Shipped,1498.5
+ORD10117,2025-07-06,CUST1175,Customer_61,Chennai,Electronics,Smart Watch,3,999.0,10,Debit Card,Pending,2697.3
+ORD10118,2025-07-10,CUST1038,Customer_54,Madurai,Fashion,Jacket,1,199.0,25,Credit Card,Shipped,149.25
+ORD10119,2025-04-30,CUST1232,Customer_168,Chennai,Books,Python Basics,1,4999.0,15,Credit Card,Cancelled,4249.15
+ORD10120,2025-08-08,CUST1131,Customer_26,Hyderabad,Electronics,Headphones,5,4999.0,25,Debit Card,Delivered,18746.25
+ORD10121,2025-02-22,CUST1029,Customer_80,Trichy,Books,Machine Learning,4,0.0,20,Debit Card,Shipped,2556.8
+ORD10122,2025-08-10,CUST1157,Customer_220,Bengaluru,Electronics,Headphones,3,2499.0,25,Credit Card,Returned,5622.75
+ORD10123,2025-05-11,CUST1021,Customer_65,Trichy,Fashion,Handbag,3,45999.0,20,Debit Card,Shipped,110397.6
+ORD10124,2025-08-25,CUST1202,Customer_100,Hyderabad,Home,Chair,3,499.0,0,UPI,Delivered,1497.0
+ORD10125,2025-09-03,CUST1065,Customer_74,Salem,Electronics,Tablet,1,1499.0,10,Debit Card,Delivered,1349.1
+ORD10126,2025-08-14,CUST1107,Customer_192,Salem,Books,Data Science,4,45999.0,5,Debit Card,Delivered,174796.2
+ORD10127,2025-07-27,CUST1011,Customer_171,Salem,Fashion,Shoes,5,45999.0,5,Credit Card,Delivered,218495.25
+ORD10128,2025-04-06,CUST1221,Customer_17,Trichy,Electronics,Headphones,2,12999.0,10,UPI,Returned,23398.2
+ORD10129,2025-07-19,CUST1035,Customer_121,Coimbatore,Books,Database Systems,2,199.0,5,Cash,Delivered,378.1
+ORD10130,2025-09-04,CUST1017,Customer_187,Trichy,Books,Database Systems,3,999.0,25,Cash,Delivered,2247.75
+ORD10131,2025-03-13,CUST1089,Customer_23,Hyderabad,Books,Data Science,4,799.0,0,Net Banking,Cancelled,3196.0
+ORD10132,2025-11-14,CUST1180,Customer_135,Hyderabad,Electronics,Smart Watch,1,4999.0,0,Debit Card,Delivered,4999.0
+ORD10133,2025-07-04,CUST1198,Customer_172,Bengaluru,Electronics,Mobile,4,199.0,10,Debit Card,Delivered,716.4
+ORD10134,2025-01-06,CUST1000,Customer_181,Madurai,Electronics,Tablet,4,12999.0,5,UPI,Delivered,49396.2
+ORD10135,2025-07-25,CUST1126,Customer_71,Trichy,Home,Cookware Set,1,1499.0,25,Cash,Delivered,1124.25
+ORD10136,2025-02-01,CUST1185,Customer_108,Trichy,Electronics,Laptop,3,799.0,0,Net Banking,Delivered,2397.0
+ORD10137,2025-04-09,CUST1089,Customer_79,0,Electronics,Tablet,4,12999.0,0,UPI,Returned,51996.0
+ORD10138,2025-09-13,CUST1086,Customer_162,Hyderabad,Electronics,Laptop,2,999.0,15,Debit Card,Delivered,1698.3
+ORD10139,2025-07-06,CUST1089,Customer_46,Chennai,Home,Lamp,1,999.0,15,Cash,Delivered,849.15
+ORD10140,2025-03-17,CUST1236,Customer_237,CHENNAI,Electronics,Mobile,5,999.0,0,Net Banking,Delivered,4995.0
+ORD10141,2025-06-26,CUST1133,Customer_196,Trichy,Books,Data Science,3,199.0,10,Credit Card,Delivered,537.3
+ORD10142,2025-11-11,CUST1069,Customer_206,Coimbatore,Electronics,Laptop,1,199.0,20,Cash,Delivered,159.2
+ORD10143,2025-10-14,CUST1043,Customer_78,Madurai,Books,Data Science,5,4999.0,20,Net Banking,Delivered,19996.0
+ORD10144,2025-12-15,CUST1199,Customer_16,Madurai,Books,Database Systems,5,4999.0,25,UPI,Delivered,18746.25
+ORD10145,2025-09-12,CUST1151,Customer_71,Hyderabad,Books,Machine Learning,4,1499.0,0,Credit Card,Pending,5996.0
+ORD10146,2025-11-21,CUST1085,Customer_96,Bengaluru,Home,Mixer,4,799.0,0,Net Banking,Delivered,3196.0
+ORD10147,2025-07-09,CUST1018,Customer_147,Hyderabad,Home,Chair,4,299.0,0,Net Banking,Delivered,1196.0
+ORD10148,2025-11-04,CUST1100,Customer_2,Coimbatore,Home,Mixer,1,299.0,10,Debit Card,Pending,269.1
+ORD10149,2025-12-11,CUST1145,Customer_10,Coimbatore,Electronics,Laptop,1,12999.0,15,Cash,Delivered,11049.15
+ORD10150,2025-05-07,CUST1094,Customer_178,Madurai,Books,Machine Learning,3,999.0,0,Debit Card,Delivered,2997.0
+ORD10151,2025-10-14,CUST1100,Customer_125,Salem,Home,Cookware Set,4,799.0,0,Credit Card,Delivered,3196.0
+ORD10152,2025-09-11,CUST1029,0,Chennai,Home,Mixer,5,45999.0,5,Net Banking,Delivered,218495.25
+ORD10153,2025-08-01,CUST1248,Customer_229,Chennai,Electronics,Mobile,2,199.0,10,Debit Card,Delivered,358.2
+ORD10154,2025-09-07,CUST1169,Customer_140,Madurai,Home,Lamp,3,2499.0,25,Cash,Delivered,5622.75
+ORD10155,2025-03-25,CUST1032,Customer_70,Hyderabad,Electronics,Laptop,1,499.0,0,Credit Card,Delivered,499.0
+ORD10156,2025-01-13,CUST1201,Customer_150,Coimbatore,Fashion,T-Shirt,3,1499.0,5,UPI,Delivered,4272.15
+ORD10157,2025-02-14,CUST1228,Customer_32,Hyderabad,Home,Bedsheet,3,999.0,20,Debit Card,Delivered,2397.6
+ORD10158,2025-05-07,CUST1011,Customer_105,Bengaluru,Fashion,Handbag,3,999.0,25,Credit Card,Delivered,2247.75
+ORD10159,2025-04-24,CUST1117,Customer_84,Salem,Electronics,Smart Watch,3,999.0,0,UPI,Pending,2997.0
+ORD10160,2025-10-03,CUST1093,Customer_129,Madurai,Books,Data Science,2,199.0,0,Debit Card,Returned,398.0
+ORD10161,2025-07-24,CUST1154,Customer_182,Chennai,Home,Lamp,4,199.0,5,Credit Card,Cancelled,756.2
+ORD10162,2025-12-03,CUST1166,Customer_239,Trichy,Electronics,Mobile,5,499.0,10,Credit Card,Delivered,2245.5
+ORD10163,2025-09-30,CUST1136,Customer_245,Hyderabad,Books,Database Systems,3,45999.0,0,Debit Card,Delivered,137997.0
+ORD10164,2025-02-27,CUST1245,Customer_58,Coimbatore,Books,Data Science,3,799.0,20,Credit Card,Delivered,1917.6
+ORD10165,2025-11-24,CUST1148,Customer_198,Trichy,Fashion,Shoes,3,999.0,0,Net Banking,Delivered,2997.0
+ORD10166,2025-08-07,CUST1075,Customer_211,Bengaluru,Electronics,Headphones,4,299.0,20,Debit Card,Delivered,956.8
+ORD10167,2025-04-19,CUST1246,Customer_146,Madurai,Books,Machine Learning,1,4999.0,25,Credit Card,Shipped,3749.25
+ORD10168,2025-10-06,CUST1028,Customer_134,Hyderabad,Home,Bedsheet,1,299.0,25,UPI,Delivered,224.25
+ORD10169,2025-06-23,CUST1160,Customer_45,Chennai,Home,Lamp,2,12999.0,15,UPI,Delivered,22098.3
+ORD10170,2025-11-24,CUST1234,Customer_97,Hyderabad,Fashion,Handbag,1,299.0,15,Net Banking,Returned,254.15
+ORD10171,2025-09-21,CUST1189,Customer_23,Salem,Books,Data Science,3,12999.0,20,Debit Card,Delivered,31197.6
+ORD10172,2025-11-11,CUST1116,Customer_23,Trichy,Electronics,Mobile,3,2499.0,10,Credit Card,Delivered,6747.3
+ORD10173,2025-04-21,CUST1014,Customer_154,Salem,Home,Bedsheet,3,4999.0,0,Credit Card,Delivered,14997.0
+ORD10174,2025-07-06,CUST1001,Customer_205,Bengaluru,Books,Machine Learning,2,299.0,0,UPI,Delivered,598.0
+ORD10175,2025-09-26,CUST1179,Customer_135,Chennai,Books,Python Basics,3,2499.0,15,net banking,Shipped,6372.45
+ORD10176,2025-08-17,CUST1230,Customer_79,Trichy,Fashion,Handbag,1,1499.0,20,UPI,Delivered,1199.2
+ORD10177,2025-06-05,CUST1116,0,Bengaluru,Home,Lamp,4,799.0,0,UPI,Delivered,3196.0
+ORD10178,2025-07-08,CUST1171,Customer_27,Salem,Home,Chair,4,2499.0,0,Net Banking,Pending,9996.0
+ORD10179,2025-09-29,CUST1181,Customer_26,Salem,Electronics,Laptop,5,799.0,10,Debit Card,Pending,3595.5
+ORD10180,2025-01-02,CUST1017,Customer_97,Trichy,Home,Mixer,1,299.0,5,Credit Card,Returned,284.05
+ORD10181,2025-09-03,CUST1002,Customer_207,Chennai,Electronics,Mobile,3,45999.0,15,Debit Card,Pending,117297.45
+ORD10182,2025-07-29,CUST1134,Customer_36,Salem,Home,Lamp,4,2499.0,15,Cash,Delivered,8496.6
+ORD10183,2025-10-13,CUST1170,Customer_109,Madurai,Fashion,T-Shirt,1,4999.0,5,Cash,Delivered,4749.05
+ORD10184,2025-12-25,CUST1209,Customer_55,Bengaluru,Home,Mixer,4,299.0,0,Cash,Delivered,1196.0
+ORD10185,2025-01-13,CUST1235,Customer_192,Trichy,Electronics,Tablet,3,999.0,10,Net Banking,Delivered,2697.3
+ORD10186,2025-04-06,CUST1165,Customer_219,Coimbatore,Electronics,Smart Watch,4,199.0,10,UPI,Shipped,716.4
+ORD10187,2025-08-09,CUST1164,Customer_185,Coimbatore,Fashion,T-Shirt,5,2499.0,15,Debit Card,Pending,10620.75
+ORD10188,2025-08-26,CUST1185,Customer_69,Chennai,Home,Lamp,5,4999.0,10,Credit Card,Delivered,22495.5
+ORD10189,2025-04-04,CUST1160,Customer_61,Madurai,Home,Chair,4,1499.0,25,Cash,Delivered,4497.0
+ORD10190,2025-12-04,CUST1107,Customer_130,Salem,Fashion,Shoes,1,999.0,5,Debit Card,Delivered,949.05
+ORD10191,2025-09-26,CUST1186,Customer_55,Coimbatore,Home,Mixer,1,1499.0,0,Cash,Cancelled,1499.0
+ORD10192,2025-06-20,CUST1094,Customer_122,Chennai,Home,Cookware Set,1,299.0,25,Cash,Delivered,224.25
+ORD10193,2025-04-04,CUST1121,Customer_97,Bengaluru,Electronics,Mobile,4,199.0,5,Credit Card,Pending,756.2
+ORD10194,2025-05-29,CUST1010,Customer_80,Madurai,Home,Lamp,1,2499.0,20,Net Banking,Pending,1999.2
+ORD10195,2025-04-22,CUST1067,Customer_87,Madurai,Home,Chair,3,2499.0,15,UPI,Cancelled,6372.45
+ORD10196,2025-02-24,CUST1122,Customer_38,Hyderabad,Fashion,T-Shirt,5,45999.0,10,Net Banking,Pending,206995.5
+ORD10197,2025-12-03,CUST1209,Customer_119,Chennai,Fashion,Jacket,3,45999.0,20,Debit Card,Shipped,110397.6
+ORD10198,2025-04-26,CUST1195,Customer_208,Chennai,Books,Machine Learning,1,299.0,10,Net Banking,Delivered,269.1
+ORD10199,2025-05-23,CUST1112,Customer_78,Hyderabad,Electronics,Mobile,3,299.0,25,Debit Card,Delivered,672.75
+ORD10200,2025-07-20,CUST1097,Customer_157,Salem,Home,Mixer,1,199.0,0,Debit Card,Delivered,199.0
+ORD10201,2025-06-29,CUST1092,Customer_154,Chennai,Home,Cookware Set,4,45999.0,0,UPI,Delivered,183996.0
+ORD10202,2025-07-21,CUST1215,Customer_35,Hyderabad,Books,Novel,3,4999.0,0,Credit Card,Returned,14997.0
+ORD10203,2025-12-30,CUST1021,Customer_79,Salem,Home,Chair,4,4999.0,10,UPI,Delivered,17996.4
+ORD10204,2025-02-22,CUST1193,Customer_67,Salem,Electronics,Mobile,4,199.0,20,Net Banking,Pending,636.8
+ORD10205,2025-06-29,CUST1171,Customer_87,Trichy,Books,Machine Learning,2,4999.0,0,Debit Card,Delivered,9998.0
+ORD10206,2025-11-09,CUST1126,Customer_157,Madurai,Electronics,Headphones,1,12999.0,20,Cash,Delivered,10399.2
+ORD10207,2025-11-04,CUST1133,Customer_34,Bengaluru,Books,Database Systems,5,799.0,10,Cash,Cancelled,3595.5
+ORD10208,2025-05-17,CUST1169,Customer_97,Madurai,Books,Database Systems,1,199.0,25,Debit Card,Delivered,149.25
+ORD10209,2025-07-01,CUST1024,Customer_169,Madurai,Fashion,T-Shirt,5,199.0,20,UPI,Delivered,796.0
+ORD10210,2025-01-01,CUST1246,Customer_169,Trichy,Electronics,Laptop,1,499.0,25,Credit Card,Delivered,374.25
+ORD10211,2025-02-13,CUST1184,Customer_151,Salem,Home,Cookware Set,4,999.0,10,UPI,Shipped,3596.4
+ORD10212,2025-08-15,CUST1084,Customer_71,Salem,Home,Cookware Set,3,999.0,10,Debit Card,Delivered,2697.3
+ORD10213,2025-11-27,CUST1054,Customer_3,Chennai,Electronics,Smart Watch,3,12999.0,15,Debit Card,Delivered,33147.45
+ORD10214,2025-04-08,CUST1143,0,Trichy,Home,Bedsheet,2,45999.0,10,Credit Card,Delivered,82798.2
+ORD10215,2025-07-27,CUST1094,Customer_32,Chennai,Home,Mixer,5,299.0,10,Net Banking,Shipped,1345.5
+ORD10216,2025-09-22,CUST1141,Customer_31,Trichy,Electronics,Headphones,5,299.0,5,Net Banking,Shipped,1420.25
+ORD10217,2025-10-15,CUST1166,Customer_82,Chennai,Books,Machine Learning,5,1499.0,0,Credit Card,Delivered,7495.0
+ORD10218,2025-09-28,CUST1155,Customer_43,Coimbatore,Electronics,Tablet,4,12999.0,15,Net Banking,Delivered,44196.6
+ORD10219,2025-05-20,CUST1223,Customer_135,Hyderabad,Books,Novel,5,199.0,15,Cash,Pending,845.75
+ORD10220,2025-08-25,CUST1219,Customer_105,Madurai,Home,Chair,3,12999.0,15,Net Banking,Delivered,33147.45
+ORD10221,2025-03-13,CUST1178,Customer_1,Madurai,Home,Lamp,4,12999.0,5,Net Banking,Delivered,49396.2
+ORD10222,2025-06-04,CUST1118,Customer_61,Bengaluru,Home,Lamp,1,12999.0,25,Net Banking,Delivered,9749.25
+ORD10223,2025-07-09,CUST1176,Customer_14,Hyderabad,Fashion,Shoes,5,999.0,10,Cash,Pending,4495.5
+ORD10224,2025-09-25,CUST1008,Customer_180,Salem,Books,Novel,5,12999.0,0,Net Banking,Delivered,64995.0
+ORD10225,2025-11-17,CUST1185,Customer_224,Bengaluru,Fashion,T-Shirt,1,799.0,20,Cash,Delivered,639.2
+ORD10226,2025-04-17,CUST1172,Customer_6,Coimbatore,Fashion,Shoes,5,299.0,25,Credit Card,Shipped,1121.25
+ORD10227,2025-08-20,CUST1149,Customer_103,Bengaluru,Electronics,Laptop,1,1499.0,10,UPI,Delivered,1349.1
+ORD10228,2025-02-11,CUST1159,Customer_10,Madurai,Fashion,Jeans,4,799.0,5,Credit Card,Delivered,3036.2
+ORD10229,2025-07-09,CUST1196,Customer_71,Salem,Electronics,Headphones,3,1499.0,10,UPI,Delivered,4047.3
+ORD10230,2025-05-19,CUST1214,0,Coimbatore,Electronics,Mobile,1,499.0,10,Credit Card,Shipped,449.1
+ORD10231,2025-04-13,CUST1196,Customer_226,Madurai,Fashion,Shoes,2,1499.0,5,UPI,Returned,2848.1
+ORD10232,2025-06-20,CUST1041,Customer_158,Hyderabad,Books,Database Systems,1,299.0,15,UPI,Shipped,254.15
+ORD10233,2025-12-17,CUST1052,Customer_228,Chennai,Books,Novel,5,299.0,15,Debit Card,Delivered,1270.75
+ORD10234,2025-09-30,CUST1223,Customer_149,Trichy,Books,Database Systems,4,12999.0,0,UPI,Delivered,51996.0
+ORD10235,2025-08-09,CUST1186,Customer_126,Coimbatore,Books,Data Science,4,2499.0,0,0,Cancelled,9996.0
+ORD10236,2025-08-01,CUST1073,Customer_188,Salem,Books,Novel,1,499.0,15,debit card,Pending,424.15
+ORD10237,2025-12-07,CUST1038,Customer_209,Bengaluru,Fashion,Shoes,3,199.0,25,Net Banking,Delivered,447.75
+ORD10238,2025-02-25,CUST1121,Customer_97,Hyderabad,Fashion,Jacket,2,4999.0,20,Net Banking,Delivered,7998.4
+ORD10239,2025-12-08,CUST1014,Customer_74,Bengaluru,Home,Mixer,4,1499.0,10,Debit Card,Shipped,5396.4
+ORD10240,2025-04-12,CUST1198,Customer_115,Coimbatore,Books,Novel,5,2499.0,20,Cash,Delivered,9996.0
+ORD10241,2025-07-11,CUST1156,Customer_191,Hyderabad,Fashion,T-Shirt,5,12999.0,10,UPI,Delivered,58495.5
+ORD10242,2025-11-06,CUST1122,Customer_239,Salem,Home,Lamp,3,999.0,15,UPI,Delivered,2547.45
+ORD10243,2025-07-19,CUST1110,Customer_170,Coimbatore,Books,Python Basics,4,199.0,0,Debit Card,Delivered,796.0
+ORD10244,2025-08-21,CUST1130,Customer_51,Salem,Electronics,Mobile,1,45999.0,25,Debit Card,Delivered,34499.25
+ORD10245,2025-08-15,CUST1082,Customer_192,Bengaluru,Home,Cookware Set,5,2499.0,0,Cash,Shipped,12495.0
+ORD10246,2025-05-19,CUST1009,Customer_204,Madurai,Fashion,Shoes,3,999.0,20,Net Banking,Delivered,2397.6
+ORD10247,2025-12-10,CUST1091,Customer_56,Hyderabad,Electronics,Smart Watch,4,499.0,0,Credit Card,Delivered,1996.0
+ORD10248,2025-11-01,CUST1028,Customer_208,Chennai,Electronics,Tablet,4,12999.0,15,Net Banking,Delivered,44196.6
+ORD10249,2025-05-29,CUST1206,Customer_41,Madurai,Electronics,Headphones,4,199.0,25,UPI,Delivered,597.0
+ORD10250,2025-04-25,CUST1034,Customer_32,Chennai,Home,Bedsheet,4,199.0,20,Debit Card,Delivered,636.8
+ORD10251,2025-03-04,CUST1005,Customer_15,Bengaluru,Fashion,T-Shirt,4,199.0,25,Cash,Delivered,597.0
+ORD10252,2025-04-14,CUST1139,Customer_62,Hyderabad,Electronics,Mobile,5,499.0,10,Net Banking,Shipped,2245.5
+ORD10253,2025-12-05,CUST1110,Customer_155,Madurai,Books,Data Science,3,1499.0,0,Cash,Delivered,4497.0
+ORD10254,2025-12-25,CUST1037,Customer_28,Madurai,Electronics,Tablet,4,45999.0,25,Net Banking,Delivered,137997.0
+ORD10255,2025-06-05,CUST1076,Customer_209,Coimbatore,Electronics,Mobile,2,499.0,5,UPI,Delivered,948.1
+ORD10256,2025-09-30,CUST1092,Customer_64,Trichy,Home,Lamp,2,4999.0,0,Credit Card,Delivered,9998.0
+ORD10257,2025-01-06,CUST1146,Customer_238,Bengaluru,Home,Chair,3,45999.0,10,Cash,Pending,124197.3
+ORD10258,2025-05-27,CUST1066,Customer_187,0,Fashion,Handbag,1,299.0,25,Cash,Delivered,224.25
+ORD10259,2025-07-03,CUST1135,Customer_242,Bengaluru,Books,Data Science,1,12999.0,20,Credit Card,Cancelled,10399.2
+ORD10260,2025-01-28,CUST1007,Customer_186,Salem,Home,Lamp,1,499.0,10,Cash,Delivered,449.1
+ORD10261,2025-02-07,CUST1246,Customer_130,Hyderabad,Electronics,Laptop,2,999.0,5,Cash,Pending,1898.1
+ORD10262,2025-04-29,CUST1121,Customer_127,Salem,Fashion,Handbag,1,45999.0,25,Net Banking,Delivered,34499.25
+ORD10263,2025-10-20,CUST1083,Customer_36,Chennai,Electronics,Laptop,5,4999.0,15,Net Banking,Shipped,21245.75
+ORD10264,2025-09-01,CUST1174,Customer_114,Salem,Electronics,Laptop,4,299.0,0,Credit Card,Delivered,1196.0
+ORD10265,2025-03-09,CUST1131,Customer_199,Salem,Home,Mixer,2,1499.0,20,UPI,Delivered,2398.4
+ORD10266,2025-08-02,CUST1178,Customer_13,Coimbatore,Fashion,Shoes,3,999.0,15,Cash,Pending,2547.45
+ORD10267,2025-08-06,CUST1084,Customer_15,Madurai,Books,Machine Learning,3,45999.0,25,UPI,Shipped,103497.75
+ORD10268,2025-06-26,CUST1194,Customer_89,0,Books,Python Basics,4,12999.0,25,Credit Card,Delivered,38997.0
+ORD10269,2025-10-26,CUST1044,Customer_215,Bengaluru,Home,Cookware Set,2,999.0,10,Credit Card,Delivered,1798.2
+ORD10270,2025-06-13,CUST1135,Customer_188,Hyderabad,Home,Lamp,1,299.0,25,Net Banking,Delivered,224.25
+ORD10271,2025-02-27,CUST1086,Customer_22,Hyderabad,Fashion,Jacket,1,999.0,20,Cash,Pending,799.2
+ORD10272,2025-09-26,CUST1015,Customer_191,Salem,Books,Data Science,5,799.0,15,Debit Card,Delivered,3395.75
+ORD10273,2025-11-04,CUST1076,Customer_218,Trichy,Books,Database Systems,5,2499.0,20,Credit Card,Delivered,9996.0
+ORD10274,2025-02-27,CUST1194,Customer_225,Bengaluru,Books,Machine Learning,1,1499.0,5,cash,Shipped,1424.05
+ORD10275,2025-10-15,CUST1239,Customer_203,Hyderabad,Electronics,Laptop,3,299.0,5,UPI,Pending,852.15
+ORD10276,2025-04-15,CUST1008,Customer_74,Salem,Books,Data Science,3,999.0,0,Net Banking,Shipped,2997.0
+ORD10277,2025-08-16,CUST1059,Customer_25,Hyderabad,Electronics,Smart Watch,5,2499.0,0,UPI,Pending,12495.0
+ORD10278,2025-09-04,CUST1077,Customer_101,Chennai,Fashion,Shoes,4,2499.0,5,Credit Card,Pending,9496.2
+ORD10279,2025-07-07,CUST1076,Customer_176,Chennai,Electronics,Headphones,1,999.0,25,Credit Card,Delivered,749.25
+ORD10280,2025-03-24,CUST1244,Customer_171,Hyderabad,Fashion,T-Shirt,5,12999.0,20,UPI,Delivered,51996.0
+ORD10281,2025-07-05,CUST1248,Customer_117,Chennai,Books,Novel,5,799.0,5,Credit Card,Pending,3795.25
+ORD10282,2025-09-09,CUST1070,Customer_166,Hyderabad,Books,Database Systems,1,499.0,0,Cash,Delivered,499.0
+ORD10283,2025-12-21,CUST1014,Customer_41,SALEM,Fashion,Shoes,1,799.0,5,Credit Card,Cancelled,759.05
+ORD10284,2025-08-26,CUST1070,Customer_173,Coimbatore,Home,Mixer,3,999.0,25,Net Banking,Delivered,2247.75
+ORD10285,2025-12-26,CUST1101,Customer_88,Trichy,Fashion,Handbag,4,1499.0,5,Cash,Delivered,5696.2
+ORD10286,2025-07-03,CUST1225,Customer_168,Salem,Home,Lamp,4,499.0,20,Debit Card,Cancelled,1596.8
+ORD10287,2025-10-11,CUST1168,Customer_110,Coimbatore,Electronics,Headphones,1,299.0,15,Credit Card,Shipped,254.15
+ORD10288,2025-07-29,CUST1021,Customer_120,0,Electronics,Tablet,2,799.0,25,Credit Card,Delivered,1198.5
+ORD10289,2025-10-31,CUST1151,Customer_97,Bengaluru,Electronics,Tablet,5,999.0,0,Net Banking,Shipped,4995.0
+ORD10290,2025-10-23,CUST1112,Customer_145,Salem,Books,Database Systems,5,799.0,20,Net Banking,Shipped,3196.0
+ORD10291,2025-04-07,CUST1228,Customer_216,Salem,Electronics,Headphones,1,499.0,5,UPI,Delivered,474.05
+ORD10292,2025-07-27,CUST1171,Customer_229,HYDERABAD,Home,Bedsheet,2,4999.0,5,UPI,Delivered,9498.1
+ORD10293,2025-05-17,CUST1000,Customer_57,Coimbatore,Electronics,Mobile,3,45999.0,15,0,Pending,117297.45
+ORD10294,2025-07-03,CUST1009,Customer_130,Coimbatore,Fashion,Jacket,1,799.0,0,Net Banking,Cancelled,799.0
+ORD10295,2025-03-17,CUST1234,Customer_96,Coimbatore,Fashion,T-Shirt,1,299.0,0,UPI,Delivered,299.0
+ORD10296,2025-10-14,CUST1207,Customer_121,Hyderabad,Books,Database Systems,5,299.0,10,UPI,Pending,1345.5
+ORD10297,2025-05-22,CUST1109,Customer_62,Bengaluru,Fashion,Jeans,1,199.0,0,Debit Card,Cancelled,199.0
+ORD10298,2025-08-25,CUST1199,Customer_216,Salem,Home,Mixer,1,799.0,15,UPI,Delivered,679.15
+ORD10299,2025-01-25,CUST1183,Customer_137,Coimbatore,Electronics,Mobile,1,45999.0,10,Credit Card,Shipped,41399.1
+ORD10300,2025-10-17,CUST1112,Customer_68,Chennai,Books,Machine Learning,5,12999.0,10,Net Banking,Delivered,58495.5
+ORD10301,2025-03-08,CUST1216,Customer_81,Salem,Electronics,Tablet,3,2499.0,5,Cash,Delivered,7122.15
+ORD10302,2025-09-07,CUST1049,Customer_17,Hyderabad,Electronics,Laptop,3,45999.0,5,Debit Card,Shipped,131097.15
+ORD10303,2025-04-28,CUST1011,Customer_117,Bengaluru,Home,Mixer,1,2499.0,0,Net Banking,Cancelled,2499.0
+ORD10304,2025-03-14,CUST1088,Customer_50,Chennai,Fashion,T-Shirt,5,2499.0,10,Net Banking,Shipped,11245.5
+ORD10305,2025-10-09,CUST1208,Customer_112,HYDERABAD,Fashion,T-Shirt,3,4999.0,5,Credit Card,Delivered,14247.15
+ORD10306,2025-12-26,CUST1187,Customer_94,Madurai,Electronics,Laptop,3,199.0,15,UPI,Delivered,507.45
+ORD10307,2025-01-10,CUST1153,Customer_168,Salem,Books,Data Science,3,45999.0,5,Credit Card,Delivered,131097.15
+ORD10308,2025-07-30,CUST1237,Customer_186,Madurai,Fashion,Handbag,5,45999.0,25,UPI,Delivered,172496.25
+ORD10309,2025-11-19,CUST1111,Customer_203,Hyderabad,Books,Machine Learning,5,4999.0,25,UPI,Delivered,18746.25
+ORD10310,2025-06-01,CUST1077,Customer_85,Hyderabad,Fashion,Shoes,1,799.0,5,Net Banking,Delivered,759.05
+ORD10311,2025-01-05,CUST1168,Customer_149,Hyderabad,Books,Machine Learning,4,799.0,10,UPI,Delivered,2876.4
+ORD10312,2025-07-14,CUST1163,Customer_146,Coimbatore,Home,Bedsheet,3,799.0,10,Debit Card,Shipped,2157.3
+ORD10313,2025-10-10,CUST1120,Customer_183,Bengaluru,Books,Data Science,4,1499.0,20,Debit Card,Delivered,4796.8
+ORD10314,2025-04-23,CUST1022,Customer_157,Coimbatore,Home,Lamp,5,2499.0,25,Debit Card,Delivered,9371.25
+ORD10315,2025-09-28,CUST1170,0,Bengaluru,Home,Cookware Set,5,1499.0,15,Net Banking,Delivered,6370.75
+ORD10316,2025-06-12,CUST1133,Customer_74,Trichy,Books,Python Basics,5,199.0,10,Credit Card,Delivered,895.5
+ORD10317,2025-04-15,CUST1238,Customer_109,Coimbatore,Home,Lamp,4,4999.0,0,Cash,Delivered,19996.0
+ORD10318,2025-06-30,CUST1196,Customer_145,Madurai,Electronics,Headphones,5,45999.0,25,UPI,Delivered,172496.25
+ORD10319,2025-02-13,CUST1170,Customer_18,Bengaluru,Home,Lamp,1,2499.0,15,Cash,Cancelled,2124.15
+ORD10320,2025-10-09,CUST1024,Customer_42,Coimbatore,Fashion,Handbag,5,1499.0,15,Credit Card,Delivered,6370.75
+ORD10321,2025-06-24,CUST1017,Customer_240,Salem,Books,Python Basics,2,1499.0,10,Credit Card,Shipped,2698.2
+ORD10322,2025-06-11,CUST1189,Customer_212,HYDERABAD,Electronics,Laptop,4,999.0,15,Net Banking,Returned,3396.6
+ORD10323,2025-12-17,CUST1140,Customer_101,Bengaluru,Books,Database Systems,2,1499.0,10,Debit Card,Pending,2698.2
+ORD10324,2025-12-06,CUST1042,Customer_45,Bengaluru,Fashion,Handbag,5,12999.0,5,Debit Card,Delivered,61745.25
+ORD10325,2025-05-20,CUST1077,Customer_82,Coimbatore,Fashion,Shoes,1,45999.0,25,Credit Card,Cancelled,34499.25
+ORD10326,2025-05-12,CUST1027,Customer_17,Trichy,Fashion,T-Shirt,3,12999.0,20,Net Banking,Delivered,31197.6
+ORD10327,2025-03-28,CUST1145,Customer_73,Coimbatore,Home,Lamp,5,45999.0,5,Net Banking,Delivered,218495.25
+ORD10328,2025-06-25,CUST1058,Customer_14,Madurai,Home,Chair,1,4999.0,25,UPI,Cancelled,3749.25
+ORD10329,2025-07-02,CUST1187,Customer_177,Madurai,Books,Data Science,4,45999.0,10,Debit Card,Shipped,165596.4
+ORD10330,2025-05-09,CUST1062,Customer_157,Bengaluru,Books,Database Systems,2,12999.0,25,Credit Card,Delivered,19498.5
+ORD10331,2025-09-03,CUST1184,Customer_223,Bengaluru,Electronics,Headphones,2,45999.0,10,Cash,Delivered,82798.2
+ORD10332,2025-03-30,CUST1091,Customer_132,Coimbatore,Electronics,Mobile,2,4999.0,5,Debit Card,Delivered,9498.1
+ORD10333,2025-03-07,CUST1178,Customer_82,Madurai,Books,Python Basics,4,4999.0,0,UPI,Delivered,19996.0
+ORD10334,2025-06-07,CUST1055,Customer_148,Madurai,Home,Cookware Set,1,199.0,0,Net Banking,Delivered,199.0
+ORD10335,2025-05-29,CUST1154,Customer_120,Trichy,Fashion,Jacket,4,45999.0,25,Credit Card,Returned,137997.0
+ORD10336,2025-12-06,CUST1159,Customer_120,Salem,Books,Database Systems,2,999.0,0,Debit Card,Cancelled,1998.0
+ORD10337,2025-04-26,CUST1110,Customer_47,Trichy,Electronics,Smart Watch,5,799.0,10,Cash,Cancelled,3595.5
+ORD10338,2025-08-02,CUST1136,Customer_107,Chennai,Home,Cookware Set,3,299.0,15,UPI,Delivered,762.45
+ORD10339,2025-10-21,CUST1231,Customer_108,Hyderabad,Books,Database Systems,4,4999.0,10,upi,Shipped,17996.4
+ORD10340,2025-09-10,CUST1223,Customer_9,Trichy,Books,Database Systems,4,499.0,15,Debit Card,Cancelled,1696.6
+ORD10341,2025-05-23,CUST1211,Customer_205,Coimbatore,Home,Lamp,1,799.0,5,Cash,Pending,759.05
+ORD10342,2025-09-07,CUST1219,Customer_79,Salem,Books,Novel,1,2499.0,20,UPI,Delivered,1999.2
+ORD10343,2025-10-29,CUST1224,Customer_155,Coimbatore,Home,Cookware Set,4,45999.0,15,Credit Card,Delivered,156396.6
+ORD10344,2025-01-25,CUST1067,Customer_15,Hyderabad,Fashion,Jeans,2,12999.0,0,UPI,Delivered,25998.0
+ORD10345,2025-10-04,CUST1045,Customer_220,Chennai,Home,Bedsheet,3,299.0,10,Cash,Delivered,807.3
+ORD10346,2025-03-11,CUST1248,Customer_229,0,Home,Bedsheet,1,499.0,5,Net Banking,Shipped,474.05
+ORD10347,2025-04-23,CUST1225,Customer_247,Bengaluru,Home,Bedsheet,2,799.0,0,Net Banking,Pending,1598.0
+ORD10348,2025-12-29,CUST1239,Customer_19,Madurai,Books,Novel,5,45999.0,5,Debit Card,Delivered,218495.25
+ORD10349,2025-04-22,CUST1066,Customer_90,TRICHY,Books,Novel,1,199.0,20,Cash,Delivered,159.2
+ORD10350,2025-12-30,CUST1153,Customer_180,Coimbatore,Home,Chair,2,2499.0,10,UPI,Delivered,4498.2
+ORD10351,2025-10-30,CUST1135,Customer_26,Chennai,Books,Machine Learning,2,299.0,25,UPI,Delivered,448.5
+ORD10352,2025-04-01,CUST1005,Customer_217,Madurai,Electronics,Headphones,3,999.0,10,Net Banking,Delivered,2697.3
+ORD10353,2025-01-18,CUST1207,Customer_154,Trichy,Electronics,Tablet,3,199.0,20,Net Banking,Shipped,477.6
+ORD10354,2025-05-29,CUST1023,Customer_154,Madurai,Books,Novel,5,499.0,10,Credit Card,Delivered,2245.5
+ORD10355,2025-08-15,CUST1175,Customer_174,Trichy,Books,Machine Learning,2,299.0,25,net banking,Shipped,448.5
+ORD10356,2025-08-02,CUST1230,Customer_92,0,Home,Chair,2,199.0,15,Credit Card,Delivered,338.3
+ORD10357,2025-12-26,CUST1093,Customer_177,0,Fashion,Jeans,3,2499.0,5,UPI,Delivered,7122.15
+ORD10358,2025-05-31,CUST1172,Customer_82,Madurai,Books,Machine Learning,1,999.0,25,Credit Card,Delivered,749.25
+ORD10359,2025-07-11,CUST1012,Customer_224,Madurai,Electronics,Smart Watch,1,199.0,0,Credit Card,Cancelled,199.0
+ORD10360,2025-02-09,CUST1196,Customer_181,Madurai,Home,Chair,4,1499.0,20,Debit Card,Delivered,4796.8
+ORD10361,2025-08-30,CUST1024,Customer_131,Salem,Books,Database Systems,3,0.0,15,Net Banking,Pending,2547.45
+ORD10362,2025-05-18,CUST1147,Customer_194,Chennai,Electronics,Mobile,4,499.0,0,Credit Card,Delivered,1996.0
+ORD10363,2025-12-11,CUST1117,Customer_225,Trichy,Electronics,Laptop,3,2499.0,0,UPI,Pending,7497.0
+ORD10364,2025-06-29,CUST1081,Customer_42,Bengaluru,Fashion,T-Shirt,5,45999.0,20,Cash,Pending,183996.0
+ORD10365,2025-07-19,CUST1110,Customer_19,Madurai,Home,Lamp,2,12999.0,15,Credit Card,Delivered,22098.3
+ORD10366,2025-07-22,CUST1081,Customer_17,Hyderabad,Home,Bedsheet,5,12999.0,0,Net Banking,Shipped,64995.0
+ORD10367,2025-03-02,CUST1065,Customer_236,Salem,Fashion,Jacket,3,12999.0,0,Debit Card,Delivered,38997.0
+ORD10368,2025-07-11,CUST1201,Customer_161,Chennai,Fashion,Jacket,2,299.0,15,UPI,Cancelled,508.3
+ORD10369,2025-01-05,CUST1246,0,Trichy,Home,Lamp,1,499.0,10,Debit Card,Delivered,449.1
+ORD10370,2025-08-25,CUST1044,Customer_177,Salem,Home,Lamp,1,2499.0,0,Cash,Delivered,2499.0
+ORD10371,2025-06-30,CUST1113,Customer_184,Bengaluru,Books,Database Systems,4,999.0,5,Credit Card,Shipped,3796.2
+ORD10372,2025-11-07,CUST1174,Customer_63,Bengaluru,Books,Database Systems,3,299.0,15,Credit Card,Pending,762.45
+ORD10373,2025-02-06,CUST1062,Customer_131,Trichy,Fashion,Jeans,3,499.0,0,Net Banking,Delivered,1497.0
+ORD10374,2025-02-25,CUST1075,Customer_107,Madurai,Books,Python Basics,1,45999.0,20,Credit Card,Shipped,36799.2
+ORD10375,2025-08-25,CUST1238,Customer_49,Bengaluru,Electronics,Smart Watch,5,1499.0,25,UPI,Delivered,5621.25
+ORD10376,2025-12-24,CUST1204,Customer_55,Chennai,Books,Data Science,2,2499.0,5,Cash,Delivered,4748.1
+ORD10377,2025-12-15,CUST1113,Customer_154,Salem,Books,Python Basics,5,12999.0,25,Debit Card,Shipped,48746.25
+ORD10378,2025-07-16,CUST1110,Customer_99,Chennai,Electronics,Headphones,5,199.0,25,Cash,Delivered,746.25
+ORD10379,2025-03-14,CUST1248,Customer_200,Madurai,Fashion,Handbag,1,2499.0,0,Credit Card,Delivered,2499.0
+ORD10380,2025-02-28,CUST1182,Customer_52,Chennai,Electronics,Laptop,1,4999.0,5,Debit Card,Pending,4749.05
+ORD10381,2025-08-28,CUST1202,Customer_100,Chennai,Books,Machine Learning,1,499.0,5,Net Banking,Delivered,474.05
+ORD10382,2025-01-02,CUST1146,Customer_117,Coimbatore,Fashion,T-Shirt,4,799.0,10,Cash,Shipped,2876.4
+ORD10383,2025-12-26,CUST1034,Customer_118,Chennai,Books,Database Systems,5,45999.0,25,Debit Card,Delivered,172496.25
+ORD10384,2025-07-07,CUST1230,Customer_7,Trichy,Electronics,Tablet,3,1499.0,5,Debit Card,Delivered,4272.15
+ORD10385,2025-11-03,CUST1052,Customer_46,Salem,Electronics,Mobile,2,45999.0,10,Debit Card,Delivered,82798.2
+ORD10386,2025-01-30,CUST1025,Customer_46,Coimbatore,Books,Novel,4,2499.0,15,upi,Delivered,8496.6
+ORD10387,2025-09-24,CUST1237,Customer_100,Salem,Home,Mixer,3,799.0,10,Cash,Shipped,2157.3
+ORD10388,2025-04-18,CUST1013,Customer_144,Salem,Home,Mixer,5,4999.0,20,Debit Card,Delivered,19996.0
+ORD10389,2025-11-28,CUST1117,Customer_152,Madurai,Electronics,Headphones,1,999.0,0,Cash,Delivered,999.0
+ORD10390,2025-03-31,CUST1044,Customer_189,Madurai,Electronics,Tablet,5,199.0,15,Debit Card,Cancelled,845.75
+ORD10391,2025-07-24,CUST1171,Customer_54,Coimbatore,Home,Mixer,2,799.0,15,Net Banking,Delivered,1358.3
+ORD10392,2025-08-08,CUST1215,Customer_62,0,Home,Cookware Set,4,499.0,20,Net Banking,Cancelled,1596.8
+ORD10393,2025-04-04,CUST1232,Customer_129,Hyderabad,Books,Python Basics,4,12999.0,10,Net Banking,Delivered,46796.4
+ORD10394,2025-04-13,CUST1192,Customer_49,Madurai,Books,Data Science,2,4999.0,0,Credit Card,Shipped,9998.0
+ORD10395,2025-08-11,CUST1050,Customer_25,Hyderabad,Home,Lamp,3,199.0,10,Debit Card,Delivered,537.3
+ORD10396,2025-07-05,CUST1170,Customer_10,Madurai,Books,Python Basics,3,1499.0,5,Credit Card,Pending,4272.15
+ORD10397,2025-07-03,CUST1118,Customer_118,Madurai,Books,Database Systems,4,12999.0,10,Cash,Shipped,46796.4
+ORD10398,2025-06-11,CUST1213,Customer_208,Salem,Fashion,Jeans,4,2499.0,15,Credit Card,Delivered,8496.6
+ORD10399,2025-09-04,CUST1150,Customer_144,Coimbatore,Books,Python Basics,1,799.0,0,Cash,Delivered,799.0
+ORD10400,2025-01-31,CUST1183,Customer_186,SALEM,Electronics,Headphones,3,199.0,10,Cash,Shipped,537.3
+ORD10401,2025-02-21,CUST1245,Customer_200,Trichy,Books,Novel,2,299.0,0,Cash,Delivered,598.0
+ORD10402,2025-12-11,CUST1018,Customer_157,Salem,Books,Python Basics,3,999.0,0,Credit Card,Delivered,2997.0
+ORD10403,2025-03-17,CUST1081,Customer_231,Hyderabad,Home,Chair,1,999.0,5,Debit Card,Delivered,949.05
+ORD10404,2025-10-05,CUST1075,Customer_92,Hyderabad,Electronics,Headphones,4,4999.0,5,Credit Card,Pending,18996.2
+ORD10405,2025-02-09,CUST1182,Customer_134,Trichy,Books,Data Science,4,1499.0,15,Debit Card,Delivered,5096.6
+ORD10406,2025-04-11,CUST1219,Customer_144,Chennai,Books,Data Science,1,4999.0,20,Debit Card,Shipped,3999.2
+ORD10407,2025-04-21,CUST1091,Customer_148,Chennai,Fashion,Shoes,2,299.0,0,Cash,Delivered,598.0
+ORD10408,2025-11-17,CUST1187,Customer_80,Trichy,Books,Data Science,4,0.0,20,Credit Card,Cancelled,1596.8
+ORD10409,2025-09-06,CUST1186,Customer_71,Trichy,Books,Machine Learning,5,1499.0,15,Debit Card,Cancelled,6370.75
+ORD10410,2025-07-10,CUST1032,Customer_233,Salem,Fashion,T-Shirt,4,45999.0,0,Net Banking,Returned,183996.0
+ORD10411,2025-07-01,CUST1146,Customer_78,Trichy,Home,Bedsheet,5,499.0,0,Debit Card,Delivered,2495.0
+ORD10412,2025-12-01,CUST1027,Customer_43,Coimbatore,Books,Machine Learning,1,1499.0,25,Net Banking,Cancelled,1124.25
+ORD10413,2025-07-28,CUST1122,Customer_154,Chennai,Fashion,Jacket,1,1499.0,20,Credit Card,Delivered,1199.2
+ORD10414,2025-01-22,CUST1179,Customer_90,Chennai,Electronics,Headphones,4,299.0,10,Credit Card,Delivered,1076.4
+ORD10415,2025-06-15,CUST1125,Customer_78,Bengaluru,Home,Bedsheet,3,2499.0,5,Credit Card,Delivered,7122.15
+ORD10416,2025-04-09,CUST1176,Customer_199,Trichy,Electronics,Laptop,5,299.0,10,Debit Card,Delivered,1345.5
+ORD10417,2025-07-27,CUST1036,Customer_161,Madurai,Electronics,Smart Watch,2,1499.0,20,UPI,Cancelled,2398.4
+ORD10418,2025-01-08,CUST1153,Customer_26,Madurai,Fashion,Handbag,4,199.0,5,Debit Card,Delivered,756.2
+ORD10419,2025-07-09,CUST1098,Customer_121,Trichy,Books,Python Basics,2,499.0,10,Debit Card,Shipped,898.2
+ORD10420,2025-06-24,CUST1097,Customer_45,Coimbatore,Fashion,T-Shirt,4,299.0,25,Cash,Pending,897.0
+ORD10421,2025-09-30,CUST1126,Customer_212,Madurai,Fashion,Handbag,3,2499.0,5,Cash,Pending,7122.15
+ORD10422,2025-01-17,CUST1226,Customer_63,Bengaluru,Fashion,Shoes,3,799.0,0,Debit Card,Delivered,2397.0
+ORD10423,2025-03-31,CUST1167,Customer_195,Hyderabad,Fashion,Jeans,3,4999.0,10,Net Banking,Delivered,13497.3
+ORD10424,2025-05-21,CUST1079,Customer_180,Trichy,Home,Lamp,3,1499.0,5,Cash,Pending,4272.15
+ORD10425,2025-05-25,CUST1037,Customer_68,Coimbatore,Books,Data Science,1,45999.0,25,Debit Card,Delivered,34499.25
+ORD10426,2025-06-15,CUST1076,Customer_154,Coimbatore,Electronics,Tablet,1,799.0,5,UPI,Delivered,759.05
+ORD10427,2025-12-03,CUST1125,Customer_203,Salem,Electronics,Laptop,5,999.0,5,Net Banking,Delivered,4745.25
+ORD10428,2025-03-19,CUST1086,Customer_2,Coimbatore,Books,Python Basics,2,12999.0,25,Credit Card,Delivered,19498.5
+ORD10429,2025-09-19,CUST1053,Customer_142,Madurai,Electronics,Smart Watch,4,2499.0,10,Debit Card,Cancelled,8996.4
+ORD10430,2025-06-12,CUST1149,Customer_108,Hyderabad,Books,Python Basics,4,45999.0,15,Debit Card,Delivered,156396.6
+ORD10431,2025-01-14,CUST1015,Customer_30,Madurai,Electronics,Laptop,1,12999.0,10,Net Banking,Delivered,11699.1
+ORD10432,2025-08-27,CUST1027,Customer_49,Trichy,Fashion,Jacket,4,2499.0,20,Cash,Delivered,7996.8
+ORD10433,2025-03-13,CUST1239,Customer_140,Hyderabad,Electronics,Smart Watch,1,199.0,25,Cash,Delivered,149.25
+ORD10434,2025-05-23,CUST1162,Customer_218,Trichy,Books,Database Systems,5,4999.0,10,Cash,Delivered,22495.5
+ORD10435,2025-11-06,CUST1187,Customer_44,Coimbatore,Books,Python Basics,2,799.0,5,Credit Card,Delivered,1518.1
+ORD10436,2025-10-10,CUST1172,Customer_161,Bengaluru,Books,Python Basics,5,499.0,25,Net Banking,Delivered,1871.25
+ORD10437,2025-09-26,CUST1045,Customer_13,Chennai,Books,Database Systems,3,2499.0,0,Net Banking,Shipped,7497.0
+ORD10438,2025-08-29,CUST1071,Customer_78,Hyderabad,Books,Machine Learning,3,499.0,10,Cash,Delivered,1347.3
+ORD10439,2025-09-02,CUST1235,Customer_216,Salem,Home,Bedsheet,3,4999.0,25,Cash,Delivered,11247.75
+ORD10440,2025-06-12,CUST1182,Customer_126,CHENNAI,Home,Bedsheet,5,1499.0,10,UPI,Delivered,6745.5
+ORD10441,2025-03-01,CUST1246,Customer_98,Coimbatore,Electronics,Tablet,4,999.0,25,UPI,Delivered,2997.0
+ORD10442,2025-01-06,CUST1213,Customer_236,Coimbatore,Books,Python Basics,2,799.0,5,Debit Card,Cancelled,1518.1
+ORD10443,2025-07-16,CUST1084,Customer_26,Chennai,Electronics,Tablet,3,4999.0,0,Debit Card,Delivered,14997.0
+ORD10444,2025-02-27,CUST1025,Customer_149,Salem,Books,Database Systems,3,4999.0,0,Net Banking,Delivered,14997.0
+ORD10445,2025-11-01,CUST1231,Customer_156,Hyderabad,Books,Machine Learning,3,199.0,20,Net Banking,Delivered,477.6
+ORD10446,2025-08-05,CUST1084,Customer_48,Hyderabad,Home,Chair,2,12999.0,25,Credit Card,Returned,19498.5
+ORD10447,2025-01-26,CUST1152,Customer_228,Chennai,Home,Mixer,3,999.0,10,Credit Card,Delivered,2697.3
+ORD10448,2025-10-30,CUST1232,Customer_168,Trichy,Fashion,Shoes,2,799.0,0,UPI,Pending,1598.0
+ORD10449,2025-01-05,CUST1064,Customer_66,Madurai,Home,Chair,3,1499.0,0,Debit Card,Delivered,4497.0
+ORD10450,2025-01-20,CUST1133,Customer_234,Bengaluru,Fashion,Jeans,5,1499.0,15,UPI,Cancelled,6370.75
+ORD10451,2025-07-17,CUST1150,Customer_201,Trichy,Fashion,Jacket,5,299.0,15,UPI,Cancelled,1270.75
+ORD10452,2025-02-28,CUST1114,Customer_87,Hyderabad,Fashion,T-Shirt,2,4999.0,0,Debit Card,Delivered,9998.0
+ORD10453,2025-08-30,CUST1063,Customer_79,Madurai,Fashion,Jeans,5,2499.0,25,Credit Card,Delivered,9371.25
+ORD10454,2025-05-26,CUST1086,Customer_205,Bengaluru,Fashion,Shoes,2,199.0,20,Debit Card,Delivered,318.4
+ORD10455,2025-09-30,CUST1170,Customer_23,Bengaluru,Electronics,Smart Watch,5,999.0,0,Cash,Delivered,4995.0
+ORD10456,2025-09-06,CUST1106,Customer_81,Bengaluru,Home,Mixer,5,1499.0,5,Cash,Delivered,7120.25
+ORD10457,2025-01-14,CUST1150,Customer_48,Coimbatore,Fashion,Handbag,2,799.0,10,Cash,Delivered,1438.2
+ORD10458,2025-01-13,CUST1095,Customer_124,Bengaluru,Books,Machine Learning,4,299.0,20,Net Banking,Delivered,956.8
+ORD10459,2025-02-13,CUST1157,Customer_130,Salem,Home,Chair,5,799.0,5,Credit Card,Delivered,3795.25
+ORD10460,2025-01-19,CUST1076,Customer_84,Chennai,Home,Chair,3,199.0,20,Credit Card,Delivered,477.6
+ORD10461,2025-03-04,CUST1234,Customer_20,Hyderabad,Fashion,Shoes,4,2499.0,5,Net Banking,Delivered,9496.2
+ORD10462,2025-08-27,CUST1145,Customer_187,Salem,Electronics,Mobile,2,299.0,10,UPI,Delivered,538.2
+ORD10463,2025-12-03,CUST1086,Customer_46,Chennai,Fashion,Jacket,4,299.0,10,Cash,Returned,1076.4
+ORD10464,2025-04-10,CUST1206,Customer_131,Trichy,Electronics,Laptop,1,12999.0,15,Cash,Delivered,11049.15
+ORD10465,2025-06-12,CUST1224,Customer_183,Trichy,Books,Novel,1,999.0,25,UPI,Shipped,749.25
+ORD10466,2025-05-02,CUST1148,Customer_12,Chennai,Home,Chair,5,299.0,5,Debit Card,Delivered,1420.25
+ORD10467,2025-02-13,CUST1056,Customer_40,Salem,Books,Database Systems,5,12999.0,15,Debit Card,Delivered,55245.75
+ORD10468,2025-12-26,CUST1102,Customer_66,Chennai,Electronics,Laptop,3,12999.0,5,Credit Card,Delivered,37047.15
+ORD10469,2025-11-13,CUST1150,Customer_100,Bengaluru,Electronics,Laptop,4,199.0,15,Net Banking,Delivered,676.6
+ORD10470,2025-05-25,CUST1090,Customer_78,Coimbatore,Books,Machine Learning,1,499.0,10,Credit Card,Pending,449.1
+ORD10471,2025-11-23,CUST1044,Customer_16,Hyderabad,Electronics,Headphones,5,799.0,20,Debit Card,Shipped,3196.0
+ORD10472,2025-12-29,CUST1171,Customer_83,Trichy,Books,Database Systems,4,2499.0,15,UPI,Delivered,8496.6
+ORD10473,2025-02-19,CUST1209,Customer_162,Hyderabad,Home,Mixer,5,45999.0,5,Credit Card,Returned,218495.25
+ORD10474,2025-03-06,CUST1087,Customer_44,Coimbatore,Books,Database Systems,5,0.0,5,Cash,Delivered,3795.25
+ORD10475,2025-12-21,CUST1114,Customer_238,Bengaluru,Home,Bedsheet,1,299.0,25,0,Returned,224.25
+ORD10476,2025-10-15,CUST1046,Customer_134,Bengaluru,Books,Machine Learning,1,2499.0,10,UPI,Returned,2249.1
+ORD10477,2025-06-13,CUST1167,Customer_205,Trichy,Electronics,Laptop,5,1499.0,5,0,Delivered,7120.25
+ORD10478,2025-05-21,CUST1178,Customer_192,Trichy,Books,Novel,2,499.0,0,Cash,Delivered,998.0
+ORD10479,2025-11-10,CUST1169,Customer_100,Bengaluru,Electronics,Mobile,5,1499.0,20,Cash,Delivered,5996.0
+ORD10480,2025-05-08,CUST1134,Customer_22,Madurai,Books,Machine Learning,5,1499.0,15,Net Banking,Shipped,6370.75
+ORD10481,2025-08-27,CUST1049,Customer_18,Hyderabad,Books,Machine Learning,3,999.0,25,Credit Card,Delivered,2247.75
+ORD10482,2025-11-20,CUST1175,Customer_12,Coimbatore,Fashion,Jacket,3,799.0,20,Debit Card,Returned,1917.6
+ORD10483,2025-10-23,CUST1083,Customer_180,Hyderabad,Electronics,Smart Watch,3,45999.0,10,Credit Card,Shipped,124197.3
+ORD10484,2025-07-06,CUST1090,Customer_123,Coimbatore,Fashion,Handbag,2,199.0,25,Debit Card,Delivered,298.5
+ORD10485,2025-07-27,CUST1133,Customer_246,Madurai,Electronics,Tablet,2,45999.0,15,Cash,Delivered,78198.3
+ORD10486,2025-08-08,CUST1090,Customer_222,Salem,Fashion,Jeans,5,1499.0,15,Net Banking,Shipped,6370.75
+ORD10487,2025-07-09,CUST1136,Customer_117,Coimbatore,Home,Chair,3,299.0,0,Credit Card,Delivered,897.0
+ORD10488,2025-12-12,CUST1244,Customer_51,Hyderabad,Books,Python Basics,2,0.0,10,Cash,Pending,898.2
+ORD10489,2025-10-11,CUST1108,Customer_232,Chennai,Electronics,Tablet,1,4999.0,25,Debit Card,Delivered,3749.25
+ORD10490,2025-12-18,CUST1056,Customer_71,Bengaluru,Electronics,Headphones,5,45999.0,25,Credit Card,Delivered,172496.25
+ORD10491,2025-08-25,CUST1030,Customer_224,Bengaluru,Books,Database Systems,4,1499.0,5,Credit Card,Delivered,5696.2
+ORD10492,2025-07-13,CUST1020,Customer_48,Madurai,Electronics,Headphones,5,499.0,0,Cash,Shipped,2495.0
+ORD10493,2025-10-14,CUST1089,Customer_19,Coimbatore,Electronics,Smart Watch,4,2499.0,0,Credit Card,Delivered,9996.0
+ORD10494,2025-09-16,CUST1039,Customer_6,Salem,Fashion,Handbag,3,799.0,25,Net Banking,Pending,1797.75
+ORD10495,2025-09-03,CUST1111,Customer_84,Coimbatore,Electronics,Smart Watch,4,12999.0,25,Net Banking,Delivered,38997.0
+ORD10496,2025-05-16,CUST1044,Customer_155,Bengaluru,Home,Chair,3,999.0,20,Cash,Pending,2397.6
+ORD10497,2025-10-07,CUST1076,Customer_53,Trichy,Home,Chair,1,499.0,20,Debit Card,Delivered,399.2
+ORD10498,2025-09-28,CUST1176,Customer_107,Chennai,Books,Python Basics,4,299.0,20,Cash,Delivered,956.8
+ORD10499,2025-06-20,CUST1086,Customer_101,Madurai,Electronics,Tablet,5,299.0,0,0,Pending,1495.0
+ORD10500,2025-06-08,CUST1147,Customer_48,Trichy,Books,Novel,3,499.0,5,UPI,Delivered,1422.15
+ORD10501,2025-07-20,CUST1100,Customer_135,Hyderabad,Home,Bedsheet,5,299.0,15,UPI,Delivered,1270.75
+ORD10502,2025-02-14,CUST1245,Customer_187,Salem,Electronics,Mobile,2,799.0,20,Credit Card,Delivered,1278.4
+ORD10503,2025-09-21,CUST1116,Customer_69,Trichy,Electronics,Mobile,3,299.0,5,Credit Card,Shipped,852.15
+ORD10504,2025-03-12,CUST1091,Customer_11,Hyderabad,Books,Machine Learning,4,45999.0,10,UPI,Cancelled,165596.4
+ORD10505,2025-12-30,CUST1144,Customer_143,Trichy,Home,Lamp,3,12999.0,20,Net Banking,Delivered,31197.6
+ORD10506,2025-04-13,CUST1027,Customer_192,Salem,Electronics,Smart Watch,5,299.0,15,Credit Card,Delivered,1270.75
+ORD10507,2025-05-05,CUST1168,Customer_131,Trichy,Books,Database Systems,1,12999.0,10,Cash,Pending,11699.1
+ORD10508,2025-11-09,CUST1193,Customer_122,Madurai,Home,Cookware Set,3,1499.0,10,Cash,Delivered,4047.3
+ORD10509,2025-10-13,CUST1024,Customer_69,Bengaluru,Books,Python Basics,4,199.0,15,Net Banking,Cancelled,676.6
+ORD10510,2025-08-18,CUST1057,Customer_23,Coimbatore,Fashion,Jeans,2,0.0,20,Credit Card,Delivered,1278.4
+ORD10511,2025-05-26,CUST1241,Customer_181,Trichy,Electronics,Tablet,1,199.0,0,Cash,Returned,199.0
+ORD10512,2025-07-16,CUST1040,Customer_37,Madurai,Fashion,Jacket,2,1499.0,15,Credit Card,Shipped,2548.3
+ORD10513,2025-08-09,CUST1133,Customer_9,Coimbatore,Home,Bedsheet,3,799.0,15,Credit Card,Pending,2037.45
+ORD10514,2025-03-01,CUST1074,Customer_15,Hyderabad,Fashion,Jacket,5,499.0,15,Cash,Shipped,2120.75
+ORD10515,2025-04-08,CUST1248,Customer_131,Coimbatore,Fashion,Jeans,5,499.0,10,UPI,Delivered,2245.5
+ORD10516,2025-06-20,CUST1037,Customer_93,Hyderabad,Home,Lamp,4,12999.0,5,Cash,Delivered,49396.2
+ORD10517,2025-06-22,CUST1133,Customer_198,Trichy,Books,Python Basics,5,1499.0,0,Net Banking,Delivered,7495.0
+ORD10518,2025-05-31,CUST1172,Customer_17,Madurai,Fashion,Jeans,1,12999.0,20,Debit Card,Shipped,10399.2
+ORD10519,2025-12-16,CUST1074,Customer_154,Bengaluru,Books,Machine Learning,5,999.0,20,Cash,Shipped,3996.0
+ORD10520,2025-05-02,CUST1141,Customer_149,Trichy,Fashion,T-Shirt,4,299.0,5,Credit Card,Cancelled,1136.2
+ORD10521,2025-04-18,CUST1065,Customer_72,Hyderabad,Books,Data Science,3,4999.0,15,Credit Card,Delivered,12747.45
+ORD10522,2025-01-04,CUST1167,Customer_149,Salem,Home,Bedsheet,3,999.0,0,Cash,Delivered,2997.0
+ORD10523,2025-04-03,CUST1002,Customer_121,Coimbatore,Fashion,T-Shirt,5,299.0,20,0,Delivered,1196.0
+ORD10524,2025-01-06,CUST1246,Customer_11,Trichy,Home,Mixer,2,799.0,25,Cash,Shipped,1198.5
+ORD10525,2025-10-15,CUST1116,Customer_166,Hyderabad,Fashion,Jeans,3,12999.0,20,Debit Card,Delivered,31197.6
+ORD10526,2025-04-16,CUST1098,Customer_72,Coimbatore,Home,Cookware Set,5,799.0,15,Debit Card,Delivered,3395.75
+ORD10527,2025-05-26,CUST1224,Customer_106,Hyderabad,Home,Mixer,4,799.0,25,Net Banking,Pending,2397.0
+ORD10528,2025-09-28,CUST1151,Customer_216,Madurai,Fashion,T-Shirt,5,299.0,5,Credit Card,Delivered,1420.25
+ORD10529,2025-04-06,CUST1018,Customer_125,Chennai,Fashion,Shoes,3,1499.0,0,Credit Card,Delivered,4497.0
+ORD10530,2025-08-17,CUST1145,Customer_35,Trichy,Fashion,Jacket,4,299.0,5,Debit Card,Delivered,1136.2
+ORD10531,2025-07-21,CUST1191,Customer_119,Bengaluru,Electronics,Mobile,5,2499.0,5,Credit Card,Shipped,11870.25
+ORD10532,2025-07-31,CUST1240,Customer_14,Trichy,Books,Data Science,1,499.0,0,UPI,Delivered,499.0
+ORD10533,2025-01-06,CUST1115,Customer_247,Coimbatore,Electronics,Tablet,4,499.0,0,Debit Card,Shipped,1996.0
+ORD10534,2025-04-22,CUST1124,Customer_14,Madurai,Electronics,Tablet,1,999.0,20,Credit Card,Delivered,799.2
+ORD10535,2025-11-19,CUST1087,Customer_10,0,Home,Chair,2,499.0,20,UPI,Cancelled,798.4
+ORD10536,2025-04-16,CUST1236,Customer_140,Salem,Fashion,Handbag,4,299.0,0,Net Banking,Delivered,1196.0
+ORD10537,2025-05-19,CUST1034,Customer_38,Bengaluru,Books,Machine Learning,1,45999.0,25,Credit Card,Delivered,34499.25
+ORD10538,2025-10-26,CUST1189,Customer_108,Madurai,Home,Chair,3,12999.0,10,UPI,Delivered,35097.3
+ORD10539,2025-04-06,CUST1000,Customer_119,Trichy,Electronics,Tablet,3,299.0,20,Cash,Shipped,717.6
+ORD10540,2025-12-03,CUST1227,Customer_238,Salem,Fashion,Jeans,2,299.0,10,Cash,Delivered,538.2
+ORD10541,2025-10-24,CUST1152,Customer_34,Madurai,Home,Lamp,4,4999.0,25,UPI,Shipped,14997.0
+ORD10542,2025-08-02,CUST1172,Customer_169,Chennai,Fashion,T-Shirt,4,12999.0,0,Debit Card,Delivered,51996.0
+ORD10543,2025-10-18,CUST1176,Customer_10,Bengaluru,Home,Chair,4,2499.0,25,Debit Card,Cancelled,7497.0
+ORD10544,2025-01-22,CUST1125,Customer_122,Coimbatore,Fashion,T-Shirt,2,499.0,20,Credit Card,Pending,798.4
+ORD10545,2025-07-12,CUST1234,Customer_145,Madurai,Electronics,Tablet,4,12999.0,5,Cash,Delivered,49396.2
+ORD10546,2025-05-30,CUST1225,Customer_145,Madurai,Books,Python Basics,3,0.0,0,Debit Card,Pending,1497.0
+ORD10547,2025-09-04,CUST1088,Customer_195,Chennai,Electronics,Mobile,1,999.0,15,Debit Card,Delivered,849.15
+ORD10548,2025-09-24,CUST1143,Customer_190,Trichy,Books,Novel,3,12999.0,10,Cash,Delivered,35097.3
+ORD10549,2025-09-08,CUST1225,Customer_223,Hyderabad,Fashion,Handbag,3,499.0,25,Net Banking,Returned,1122.75
+ORD10550,2025-01-03,CUST1220,Customer_115,Hyderabad,Home,Chair,1,2499.0,0,Debit Card,Shipped,2499.0
+ORD10551,2025-11-12,CUST1146,Customer_1,Bengaluru,Electronics,Tablet,3,199.0,25,UPI,Delivered,447.75
+ORD10552,2025-03-17,CUST1150,Customer_12,Bengaluru,Books,Machine Learning,2,799.0,0,Credit Card,Delivered,1598.0
+ORD10553,2025-03-28,CUST1210,Customer_103,Coimbatore,Electronics,Laptop,1,799.0,20,Debit Card,Delivered,639.2
+ORD10554,2025-09-27,CUST1024,Customer_4,Madurai,Books,Machine Learning,3,2499.0,20,Debit Card,Returned,5997.6
+ORD10555,2025-08-13,CUST1015,Customer_170,Salem,Electronics,Mobile,5,4999.0,20,Net Banking,Delivered,19996.0
+ORD10556,2025-01-18,CUST1181,Customer_141,Madurai,Books,Novel,3,199.0,25,UPI,Delivered,447.75
+ORD10557,2025-04-23,CUST1242,Customer_98,Hyderabad,Books,Database Systems,2,999.0,15,Credit Card,Delivered,1698.3
+ORD10558,2025-09-08,CUST1072,Customer_106,COIMBATORE,Fashion,T-Shirt,4,2499.0,20,Debit Card,Delivered,7996.8
+ORD10559,2025-08-21,CUST1128,Customer_85,Madurai,Books,Database Systems,3,799.0,0,Credit Card,Delivered,2397.0
+ORD10560,2025-11-25,CUST1041,Customer_214,Chennai,Fashion,Jeans,4,799.0,20,Cash,Delivered,2556.8
+ORD10561,2025-10-06,CUST1146,Customer_121,Hyderabad,Books,Database Systems,5,799.0,5,Debit Card,Delivered,3795.25
+ORD10562,2025-07-21,CUST1224,Customer_132,Madurai,Home,Mixer,3,1499.0,20,Debit Card,Delivered,3597.6
+ORD10563,2025-03-24,CUST1161,Customer_82,Madurai,Home,Chair,1,2499.0,25,Cash,Cancelled,1874.25
+ORD10564,2025-05-05,CUST1079,Customer_197,Hyderabad,Home,Cookware Set,4,299.0,15,Net Banking,Delivered,1016.6
+ORD10565,2025-06-24,CUST1235,Customer_19,Salem,Books,Novel,5,999.0,5,Debit Card,Shipped,4745.25
+ORD10566,2025-03-10,CUST1103,Customer_130,Hyderabad,Fashion,Jeans,1,799.0,25,Credit Card,Shipped,599.25
+ORD10567,2025-02-16,CUST1182,Customer_12,Chennai,Fashion,Jeans,1,499.0,25,UPI,Pending,374.25
+ORD10568,2025-09-13,CUST1145,Customer_81,Chennai,Books,Novel,1,2499.0,25,Credit Card,Cancelled,1874.25
+ORD10569,2025-08-03,CUST1033,Customer_74,Madurai,Home,Bedsheet,1,1499.0,0,Net Banking,Delivered,1499.0
+ORD10570,2025-01-30,CUST1088,Customer_98,Bengaluru,Home,Mixer,3,2499.0,25,UPI,Delivered,5622.75
+ORD10571,2025-10-08,CUST1124,Customer_6,Salem,Fashion,Shoes,3,999.0,0,Credit Card,Delivered,2997.0
+ORD10572,2025-08-25,CUST1044,Customer_136,Madurai,Home,Cookware Set,3,1499.0,25,Credit Card,Delivered,3372.75
+ORD10573,2025-09-05,CUST1133,Customer_125,Hyderabad,Electronics,Smart Watch,5,999.0,10,Cash,Shipped,4495.5
+ORD10574,2025-01-25,CUST1020,Customer_51,Madurai,Fashion,Shoes,5,2499.0,5,Net Banking,Shipped,11870.25
+ORD10575,2025-03-15,CUST1121,Customer_11,Coimbatore,Home,Chair,5,299.0,10,Cash,Cancelled,1345.5
+ORD10576,2025-07-25,CUST1069,Customer_191,Coimbatore,Fashion,Handbag,2,999.0,25,UPI,Delivered,1498.5
+ORD10577,2025-11-10,CUST1095,Customer_185,Bengaluru,Electronics,Tablet,5,1499.0,5,Cash,Cancelled,7120.25
+ORD10578,2025-04-04,CUST1104,Customer_127,Salem,Fashion,Shoes,3,1499.0,5,Net Banking,Delivered,4272.15
+ORD10579,2025-05-07,CUST1047,Customer_140,Trichy,Fashion,Shoes,3,999.0,15,Debit Card,Delivered,2547.45
+ORD10580,2025-01-25,CUST1234,Customer_73,Coimbatore,Fashion,Jacket,2,45999.0,10,Debit Card,Delivered,82798.2
+ORD10581,2025-11-30,CUST1038,Customer_2,Trichy,Fashion,T-Shirt,2,2499.0,15,UPI,Pending,4248.3
+ORD10582,2025-12-21,CUST1030,Customer_8,Chennai,Electronics,Headphones,5,45999.0,5,Debit Card,Delivered,218495.25
+ORD10583,2025-04-26,CUST1233,Customer_250,Coimbatore,Books,Machine Learning,4,4999.0,0,Cash,Returned,19996.0
+ORD10584,2025-02-17,CUST1009,Customer_139,Coimbatore,Fashion,Jeans,2,2499.0,5,UPI,Cancelled,4748.1
+ORD10585,2025-08-14,CUST1029,Customer_124,Salem,Fashion,Handbag,1,999.0,15,Net Banking,Cancelled,849.15
+ORD10586,2025-09-23,CUST1248,Customer_53,Bengaluru,Home,Mixer,3,199.0,10,UPI,Delivered,537.3
+ORD10587,2025-04-09,CUST1243,Customer_228,Trichy,Fashion,Jeans,1,999.0,25,UPI,Pending,749.25
+ORD10588,2025-01-11,CUST1017,Customer_10,Hyderabad,Home,Lamp,3,45999.0,25,Credit Card,Pending,103497.75
+ORD10589,2025-03-26,CUST1187,Customer_213,Coimbatore,Books,Novel,3,299.0,10,Credit Card,Delivered,807.3
+ORD10590,2025-08-02,CUST1087,Customer_212,Coimbatore,Electronics,Headphones,2,999.0,25,UPI,Delivered,1498.5
+ORD10591,2025-06-22,CUST1243,Customer_112,Salem,Electronics,Headphones,2,999.0,25,Debit Card,Delivered,1498.5
+ORD10592,2025-07-28,CUST1124,Customer_8,Salem,Books,Novel,1,299.0,15,Credit Card,Delivered,254.15
+ORD10593,2025-03-05,CUST1072,Customer_36,Bengaluru,Electronics,Headphones,3,999.0,10,Net Banking,Delivered,2697.3
+ORD10594,2025-09-15,CUST1222,Customer_221,Trichy,Books,Python Basics,1,799.0,20,Cash,Returned,639.2
+ORD10595,2025-11-28,CUST1014,Customer_106,Chennai,Books,Machine Learning,4,199.0,0,Credit Card,Delivered,796.0
+ORD10596,2025-05-01,CUST1003,Customer_204,Hyderabad,Books,Database Systems,1,499.0,0,UPI,Delivered,499.0
+ORD10597,2025-10-25,CUST1190,Customer_14,Bengaluru,Electronics,Headphones,5,199.0,25,Debit Card,Returned,746.25
+ORD10598,2025-02-23,CUST1167,Customer_240,Chennai,Home,Chair,1,999.0,0,Cash,Delivered,999.0
+ORD10599,2025-11-27,CUST1008,Customer_182,Madurai,Books,Python Basics,5,799.0,10,Credit Card,Pending,3595.5
+ORD10600,2025-09-29,CUST1108,Customer_242,Coimbatore,Fashion,Jeans,5,2499.0,10,Debit Card,Delivered,11245.5
+ORD10601,2025-08-29,CUST1136,Customer_213,Trichy,Electronics,Mobile,5,999.0,5,Debit Card,Delivered,4745.25
+ORD10602,2025-08-31,CUST1153,Customer_86,Bengaluru,Books,Database Systems,4,45999.0,5,Debit Card,Delivered,174796.2
+ORD10603,2025-01-18,CUST1131,Customer_149,Coimbatore,Books,Python Basics,1,799.0,0,UPI,Delivered,799.0
+ORD10604,2025-07-06,CUST1208,Customer_236,Trichy,Fashion,T-Shirt,1,299.0,20,Net Banking,Delivered,239.2
+ORD10605,2025-12-12,CUST1015,Customer_50,Trichy,Home,Mixer,4,799.0,5,Debit Card,Pending,3036.2
+ORD10606,2025-05-24,CUST1142,Customer_222,Trichy,Home,Mixer,3,299.0,5,Cash,Delivered,852.15
+ORD10607,2025-09-19,CUST1098,Customer_167,Coimbatore,Home,Mixer,2,4999.0,10,credit card,Cancelled,8998.2
+ORD10608,2025-12-30,CUST1120,Customer_20,Bengaluru,Books,Database Systems,1,499.0,20,Cash,Delivered,399.2
+ORD10609,2025-08-27,CUST1051,Customer_216,Hyderabad,Books,Machine Learning,2,12999.0,25,UPI,Delivered,19498.5
+ORD10610,2025-10-31,CUST1068,Customer_87,Salem,Books,Data Science,4,799.0,0,UPI,Shipped,3196.0
+ORD10611,2025-10-25,CUST1246,Customer_135,Coimbatore,Electronics,Laptop,3,1499.0,5,Cash,Delivered,4272.15
+ORD10612,2025-03-17,CUST1004,Customer_137,Trichy,Fashion,Shoes,3,45999.0,20,Net Banking,Shipped,110397.6
+ORD10613,2025-07-07,CUST1019,Customer_129,Bengaluru,Books,Machine Learning,3,999.0,20,UPI,Returned,2397.6
+ORD10614,2025-11-29,CUST1078,Customer_154,Hyderabad,Fashion,Jeans,4,45999.0,0,UPI,Pending,183996.0
+ORD10615,2025-09-03,CUST1145,Customer_166,Madurai,Fashion,Handbag,5,199.0,20,Cash,Delivered,796.0
+ORD10616,2025-05-10,CUST1110,Customer_38,Chennai,Home,Lamp,5,12999.0,20,UPI,Delivered,51996.0
+ORD10617,2025-11-11,CUST1001,Customer_246,Trichy,Electronics,Smart Watch,2,199.0,20,Net Banking,Shipped,318.4
+ORD10618,2025-10-10,CUST1092,Customer_189,MADURAI,Books,Machine Learning,5,4999.0,5,Net Banking,Pending,23745.25
+ORD10619,2025-03-20,CUST1012,Customer_44,Salem,Home,Chair,5,12999.0,0,Net Banking,Delivered,64995.0
+ORD10620,2025-03-13,CUST1003,Customer_86,Hyderabad,Home,Lamp,3,12999.0,20,Credit Card,Delivered,31197.6
+ORD10621,2025-09-20,CUST1169,Customer_44,Hyderabad,Books,Machine Learning,3,199.0,20,Net Banking,Delivered,477.6
+ORD10622,2025-07-10,CUST1108,Customer_74,Trichy,Fashion,Handbag,2,299.0,5,Net Banking,Delivered,568.1
+ORD10623,2025-03-04,CUST1073,Customer_119,Hyderabad,Home,Lamp,1,199.0,0,Credit Card,Delivered,199.0
+ORD10624,2025-01-12,CUST1188,Customer_190,Madurai,Fashion,Shoes,2,45999.0,10,Debit Card,Delivered,82798.2
+ORD10625,2025-05-21,CUST1094,0,Trichy,Electronics,Headphones,2,299.0,5,UPI,Pending,568.1
+ORD10626,2025-09-11,CUST1104,Customer_134,Coimbatore,Fashion,T-Shirt,4,45999.0,0,Net Banking,Cancelled,183996.0
+ORD10627,2025-02-12,CUST1007,Customer_145,Bengaluru,Electronics,Tablet,4,4999.0,20,UPI,Shipped,15996.8
+ORD10628,2025-01-17,CUST1066,Customer_51,Madurai,Fashion,T-Shirt,2,999.0,0,Cash,Delivered,1998.0
+ORD10629,2025-03-04,CUST1239,Customer_242,Bengaluru,Home,Chair,2,2499.0,0,UPI,Delivered,4998.0
+ORD10630,2025-09-10,CUST1190,Customer_38,Coimbatore,Home,Mixer,2,299.0,25,Credit Card,Returned,448.5
+ORD10631,2025-10-19,CUST1109,Customer_152,Coimbatore,Electronics,Laptop,5,4999.0,0,UPI,Returned,24995.0
+ORD10632,2025-01-08,CUST1008,Customer_51,Bengaluru,Books,Novel,4,1499.0,10,UPI,Cancelled,5396.4
+ORD10633,2025-11-21,CUST1221,Customer_10,Madurai,Electronics,Headphones,2,4999.0,0,UPI,Pending,9998.0
+ORD10634,2025-03-31,CUST1116,Customer_120,Bengaluru,Electronics,Tablet,3,199.0,10,Debit Card,Delivered,537.3
+ORD10635,2025-07-27,CUST1010,Customer_200,Bengaluru,Fashion,T-Shirt,3,199.0,20,Debit Card,Pending,477.6
+ORD10636,2025-10-19,CUST1098,Customer_149,Chennai,Fashion,Handbag,5,2499.0,10,Cash,Delivered,11245.5
+ORD10637,2025-10-11,CUST1228,Customer_248,Madurai,Electronics,Laptop,5,4999.0,20,Credit Card,Delivered,19996.0
+ORD10638,2025-04-28,CUST1041,Customer_70,Chennai,Home,Chair,1,499.0,20,UPI,Shipped,399.2
+ORD10639,2025-12-15,CUST1140,Customer_85,Trichy,Fashion,T-Shirt,1,999.0,10,UPI,Delivered,899.1
+ORD10640,2025-06-24,CUST1163,Customer_57,Hyderabad,Books,Novel,1,199.0,5,UPI,Delivered,189.05
+ORD10641,2025-03-17,CUST1119,Customer_126,BENGALURU,Fashion,Shoes,5,2499.0,15,UPI,Delivered,10620.75
+ORD10642,2025-04-11,CUST1140,Customer_39,Trichy,Fashion,Jeans,5,999.0,0,Debit Card,Delivered,4995.0
+ORD10643,2025-05-31,CUST1011,Customer_216,Madurai,Books,Python Basics,5,4999.0,25,Cash,Cancelled,18746.25
+ORD10644,2025-09-27,CUST1036,Customer_33,Bengaluru,Electronics,Tablet,3,4999.0,15,Net Banking,Delivered,12747.45
+ORD10645,2025-03-12,CUST1073,Customer_187,Hyderabad,Books,Data Science,5,12999.0,0,0,Delivered,64995.0
+ORD10646,2025-06-29,CUST1247,Customer_18,Trichy,Electronics,Mobile,3,2499.0,0,UPI,Delivered,7497.0
+ORD10647,2025-05-04,CUST1072,Customer_184,Salem,Electronics,Laptop,1,199.0,20,Cash,Delivered,159.2
+ORD10648,2025-10-20,CUST1051,Customer_220,Coimbatore,Electronics,Mobile,1,499.0,0,Net Banking,Delivered,499.0
+ORD10649,2025-10-12,CUST1198,Customer_57,Bengaluru,Books,Database Systems,1,4999.0,25,Cash,Shipped,3749.25
+ORD10650,2025-07-14,CUST1129,Customer_244,Hyderabad,Electronics,Mobile,2,499.0,0,Debit Card,Delivered,998.0
+ORD10651,2025-08-16,CUST1245,Customer_96,Coimbatore,Home,Cookware Set,2,4999.0,10,Net Banking,Pending,8998.2
+ORD10652,2025-10-02,CUST1055,Customer_204,Chennai,Books,Python Basics,4,199.0,15,Cash,Returned,676.6
+ORD10653,2025-04-16,CUST1059,Customer_48,Trichy,Home,Bedsheet,4,999.0,10,Debit Card,Shipped,3596.4
+ORD10654,2025-01-21,CUST1022,Customer_42,Chennai,Electronics,Mobile,4,799.0,25,Cash,Delivered,2397.0
+ORD10655,2025-03-05,CUST1102,Customer_27,Hyderabad,Fashion,Shoes,2,999.0,0,Cash,Delivered,1998.0
+ORD10656,2025-06-14,CUST1039,Customer_74,Bengaluru,Electronics,Tablet,2,4999.0,25,Net Banking,Cancelled,7498.5
+ORD10657,2025-01-27,CUST1063,Customer_110,Coimbatore,Home,Chair,4,45999.0,20,debit card,Delivered,147196.8
+ORD10658,2025-11-07,CUST1230,Customer_249,Coimbatore,Home,Lamp,4,799.0,10,UPI,Pending,2876.4
+ORD10659,2025-10-12,CUST1084,Customer_180,Trichy,Books,Machine Learning,5,799.0,10,Credit Card,Pending,3595.5
+ORD10660,2025-05-28,CUST1150,Customer_170,Bengaluru,Fashion,Jeans,4,499.0,5,Net Banking,Cancelled,1896.2
+ORD10661,2025-10-08,CUST1156,Customer_32,Salem,Books,Machine Learning,5,2499.0,0,Debit Card,Returned,12495.0
+ORD10662,2025-11-22,CUST1205,Customer_234,Salem,Home,Chair,3,499.0,20,Cash,Delivered,1197.6
+ORD10663,2025-11-15,CUST1217,Customer_26,Trichy,Electronics,Laptop,2,499.0,10,Debit Card,Delivered,898.2
+ORD10664,2025-06-13,CUST1178,Customer_25,Bengaluru,Fashion,Shoes,4,45999.0,10,Credit Card,Returned,165596.4
+ORD10665,2025-08-12,CUST1196,Customer_75,Trichy,Electronics,Smart Watch,2,999.0,20,Credit Card,Delivered,1598.4
+ORD10666,2025-09-29,CUST1246,Customer_23,0,Electronics,Smart Watch,2,999.0,25,UPI,Delivered,1498.5
+ORD10667,2025-05-26,CUST1222,Customer_226,Hyderabad,Fashion,Handbag,2,1499.0,25,UPI,Shipped,2248.5
+ORD10668,2025-12-22,CUST1088,Customer_57,Hyderabad,Books,Data Science,3,4999.0,0,Credit Card,Delivered,14997.0
+ORD10669,2025-01-30,CUST1030,Customer_180,Chennai,Electronics,Headphones,1,45999.0,5,Net Banking,Cancelled,43699.05
+ORD10670,2025-02-14,CUST1177,Customer_232,Trichy,Home,Cookware Set,4,1499.0,10,Net Banking,Shipped,5396.4
+ORD10671,2025-10-02,CUST1019,Customer_126,Bengaluru,Electronics,Headphones,1,199.0,5,Cash,Delivered,189.05
+ORD10672,2025-02-03,CUST1235,Customer_87,Salem,Fashion,Jeans,1,4999.0,25,UPI,Returned,3749.25
+ORD10673,2025-05-21,CUST1182,Customer_221,Bengaluru,Fashion,Jacket,1,4999.0,25,cash,Pending,3749.25
+ORD10674,2025-11-14,CUST1208,Customer_31,Hyderabad,Fashion,T-Shirt,2,12999.0,15,UPI,Shipped,22098.3
+ORD10675,2025-08-09,CUST1236,Customer_64,Bengaluru,Books,Novel,5,12999.0,0,Credit Card,Delivered,64995.0
+ORD10676,2025-12-22,CUST1129,Customer_199,Trichy,Electronics,Tablet,2,299.0,15,Net Banking,Delivered,508.3
+ORD10677,2025-01-22,CUST1152,Customer_232,Chennai,Books,Python Basics,2,299.0,15,Net Banking,Shipped,508.3
+ORD10678,2025-06-29,CUST1012,Customer_33,Chennai,Books,Database Systems,1,499.0,15,Credit Card,Delivered,424.15
+ORD10679,2025-11-25,CUST1121,Customer_213,Chennai,Fashion,Jeans,2,199.0,0,Cash,Delivered,398.0
+ORD10680,2025-08-19,CUST1102,Customer_2,Chennai,Fashion,T-Shirt,1,799.0,0,Cash,Shipped,799.0
+ORD10681,2025-02-07,CUST1219,Customer_18,Hyderabad,Books,Database Systems,5,799.0,20,Debit Card,Delivered,3196.0
+ORD10682,2025-03-11,CUST1105,Customer_175,Madurai,Electronics,Mobile,4,12999.0,5,UPI,Delivered,49396.2
+ORD10683,2025-04-26,CUST1118,Customer_161,Trichy,Home,Lamp,1,12999.0,5,Cash,Delivered,12349.05
+ORD10684,2025-08-27,CUST1069,Customer_229,Coimbatore,Books,Data Science,5,12999.0,20,Credit Card,Delivered,51996.0
+ORD10685,2025-12-01,CUST1194,Customer_226,Trichy,Electronics,Headphones,4,45999.0,20,Cash,Pending,147196.8
+ORD10686,2025-05-28,CUST1185,Customer_84,Madurai,Fashion,Jeans,3,2499.0,25,Net Banking,Delivered,5622.75
+ORD10687,2025-01-09,CUST1098,Customer_35,Chennai,Fashion,Jeans,1,299.0,15,UPI,Delivered,254.15
+ORD10688,2025-10-15,CUST1081,Customer_179,Madurai,Electronics,Headphones,1,45999.0,20,Debit Card,Shipped,36799.2
+ORD10689,2025-02-19,CUST1074,Customer_114,Salem,Home,Cookware Set,3,999.0,10,UPI,Returned,2697.3
+ORD10690,2025-12-04,CUST1117,Customer_246,Salem,Fashion,Handbag,3,799.0,5,Net Banking,Delivered,2277.15
+ORD10691,2025-01-05,CUST1083,Customer_146,Hyderabad,Fashion,Jeans,1,4999.0,20,Net Banking,Delivered,3999.2
+ORD10692,2025-12-09,CUST1191,Customer_110,Trichy,Fashion,Shoes,3,299.0,10,Net Banking,Delivered,807.3
+ORD10693,2025-05-06,CUST1068,Customer_88,0,Electronics,Headphones,2,1499.0,10,net banking,Cancelled,2698.2
+ORD10694,2025-03-16,CUST1210,Customer_72,COIMBATORE,Books,Novel,4,999.0,10,Credit Card,Delivered,3596.4
+ORD10695,2025-06-14,CUST1213,Customer_125,Hyderabad,Fashion,Handbag,4,299.0,25,Debit Card,Delivered,897.0
+ORD10696,2025-10-05,CUST1058,Customer_30,Coimbatore,Books,Python Basics,4,45999.0,25,Net Banking,Delivered,137997.0
+ORD10697,2025-11-20,CUST1187,Customer_172,Salem,Home,Cookware Set,2,199.0,10,Net Banking,Delivered,358.2
+ORD10698,2025-10-27,CUST1210,Customer_53,Chennai,Fashion,Handbag,3,4999.0,25,Cash,Pending,11247.75
+ORD10699,2025-10-17,CUST1125,0,Madurai,Fashion,Jacket,5,299.0,15,Debit Card,Shipped,1270.75
+ORD10700,2025-03-18,CUST1110,0,Coimbatore,Home,Mixer,3,2499.0,10,UPI,Shipped,6747.3
+ORD10701,2025-10-25,CUST1061,Customer_180,Bengaluru,Fashion,Jacket,1,12999.0,15,Debit Card,Delivered,11049.15
+ORD10702,2025-05-17,CUST1143,Customer_177,Coimbatore,Books,Python Basics,4,12999.0,15,Debit Card,Delivered,44196.6
+ORD10703,2025-04-16,CUST1127,Customer_139,Chennai,Electronics,Mobile,3,4999.0,10,Debit Card,Delivered,13497.3
+ORD10704,2025-04-05,CUST1215,Customer_194,Chennai,Books,Python Basics,5,45999.0,5,Net Banking,Delivered,218495.25
+ORD10705,2025-05-15,CUST1104,Customer_186,Trichy,Electronics,Smart Watch,1,12999.0,10,Net Banking,Delivered,11699.1
+ORD10706,2025-03-09,CUST1067,Customer_218,Madurai,Electronics,Tablet,2,299.0,10,Credit Card,Delivered,538.2
+ORD10707,2025-05-27,CUST1014,Customer_164,Chennai,Books,Python Basics,2,1499.0,25,UPI,Delivered,2248.5
+ORD10708,2025-06-08,CUST1216,Customer_161,Hyderabad,Books,Python Basics,5,799.0,10,Cash,Returned,3595.5
+ORD10709,2025-06-12,CUST1235,Customer_175,Coimbatore,Books,Machine Learning,1,799.0,5,Debit Card,Pending,759.05
+ORD10710,2025-12-07,CUST1182,Customer_13,Coimbatore,Books,Database Systems,4,999.0,25,UPI,Cancelled,2997.0
+ORD10711,2025-07-08,CUST1034,Customer_40,Salem,Home,Chair,3,499.0,0,upi,Delivered,1497.0
+ORD10712,2025-12-05,CUST1182,Customer_89,CHENNAI,Fashion,Jacket,1,199.0,0,Credit Card,Returned,199.0
+ORD10713,2025-04-05,CUST1013,Customer_68,Bengaluru,Electronics,Mobile,2,4999.0,15,Cash,Delivered,8498.3
+ORD10714,2025-06-30,CUST1176,Customer_42,Trichy,Books,Database Systems,5,999.0,15,Debit Card,Delivered,4245.75
+ORD10715,2025-10-15,CUST1210,Customer_147,Madurai,Books,Python Basics,5,499.0,5,Cash,Pending,2370.25
+ORD10716,2025-11-18,CUST1101,Customer_210,Bengaluru,Books,Python Basics,3,45999.0,20,Credit Card,Delivered,110397.6
+ORD10717,2025-07-06,CUST1099,Customer_229,Trichy,Home,Cookware Set,5,2499.0,0,Net Banking,Delivered,12495.0
+ORD10718,2025-05-18,CUST1006,Customer_94,Coimbatore,Books,Python Basics,5,2499.0,15,UPI,Delivered,10620.75
+ORD10719,2025-05-10,CUST1029,Customer_19,Bengaluru,Books,Python Basics,1,199.0,0,Debit Card,Delivered,199.0
+ORD10720,2025-07-13,CUST1210,Customer_186,Trichy,Books,Python Basics,4,12999.0,5,Net Banking,Delivered,49396.2
+ORD10721,2025-11-12,CUST1048,Customer_23,Coimbatore,Fashion,Jacket,3,299.0,5,Credit Card,Shipped,852.15
+ORD10722,2025-09-30,CUST1216,Customer_54,Coimbatore,Home,Lamp,1,999.0,20,Cash,Pending,799.2
+ORD10723,2025-12-18,CUST1143,Customer_208,Coimbatore,Books,Machine Learning,4,999.0,20,UPI,Delivered,3196.8
+ORD10724,2025-05-24,CUST1110,Customer_65,Coimbatore,Electronics,Mobile,1,4999.0,25,debit card,Shipped,3749.25
+ORD10725,2025-01-16,CUST1245,Customer_140,Hyderabad,Electronics,Tablet,1,4999.0,5,Net Banking,Delivered,4749.05
+ORD10726,2025-10-29,CUST1231,Customer_24,Coimbatore,Electronics,Tablet,5,2499.0,15,Net Banking,Delivered,10620.75
+ORD10727,2025-09-02,CUST1178,Customer_34,Salem,Home,Cookware Set,4,2499.0,0,UPI,Returned,9996.0
+ORD10728,2025-04-17,CUST1071,Customer_53,Bengaluru,Home,Bedsheet,3,1499.0,10,Cash,Delivered,4047.3
+ORD10729,2025-03-29,CUST1209,Customer_249,Trichy,Electronics,Smart Watch,3,1499.0,20,Credit Card,Shipped,3597.6
+ORD10730,2025-05-09,CUST1219,Customer_136,Salem,Books,Machine Learning,4,12999.0,10,Cash,Delivered,46796.4
+ORD10731,2025-12-07,CUST1079,Customer_18,Hyderabad,Home,Cookware Set,5,1499.0,15,Cash,Shipped,6370.75
+ORD10732,2025-01-04,CUST1243,Customer_57,Salem,Electronics,Mobile,2,299.0,20,Cash,Shipped,478.4
+ORD10733,2025-11-23,CUST1082,Customer_112,Chennai,Electronics,Laptop,1,299.0,10,UPI,Delivered,269.1
+ORD10734,2025-11-02,CUST1041,Customer_5,Chennai,Books,Novel,5,999.0,15,UPI,Delivered,4245.75
+ORD10735,2025-04-05,CUST1016,Customer_154,Chennai,Fashion,Jacket,4,799.0,0,Credit Card,Shipped,3196.0
+ORD10736,2025-07-28,CUST1190,Customer_158,Madurai,Home,Bedsheet,1,299.0,15,Cash,Delivered,254.15
+ORD10737,2025-08-13,CUST1172,Customer_182,Chennai,Books,Novel,3,499.0,25,UPI,Delivered,1122.75
+ORD10738,2025-12-14,CUST1204,Customer_13,Trichy,Electronics,Tablet,2,2499.0,20,Credit Card,Shipped,3998.4
+ORD10739,2025-11-17,CUST1006,Customer_83,Salem,Electronics,Tablet,3,4999.0,5,Credit Card,Delivered,14247.15
+ORD10740,2025-02-16,CUST1154,Customer_29,Trichy,Books,Machine Learning,4,1499.0,0,Cash,Pending,5996.0
+ORD10741,2025-06-30,CUST1009,Customer_3,Bengaluru,Home,Cookware Set,1,999.0,10,Debit Card,Delivered,899.1
+ORD10742,2025-04-16,CUST1033,Customer_90,Chennai,Fashion,Jeans,4,199.0,20,Cash,Delivered,636.8
+ORD10743,2025-07-18,CUST1035,Customer_104,Hyderabad,Fashion,Shoes,1,4999.0,5,Debit Card,Shipped,4749.05
+ORD10744,2025-04-16,CUST1152,Customer_123,Madurai,Electronics,Mobile,5,499.0,15,Credit Card,Delivered,2120.75
+ORD10745,2025-10-07,CUST1005,Customer_186,Bengaluru,Home,Mixer,2,0.0,5,UPI,Delivered,2848.1
+ORD10746,2025-09-17,CUST1151,Customer_250,Hyderabad,Fashion,Jeans,5,499.0,20,Net Banking,Delivered,1996.0
+ORD10747,2025-04-18,CUST1145,Customer_76,Madurai,Home,Mixer,5,2499.0,20,credit card,Delivered,9996.0
+ORD10748,2025-01-19,CUST1214,Customer_130,Bengaluru,Home,Mixer,4,2499.0,25,UPI,Delivered,7497.0
+ORD10749,2025-10-23,CUST1133,Customer_203,Salem,Electronics,Mobile,2,12999.0,25,Credit Card,Delivered,19498.5
+ORD10750,2025-11-02,CUST1028,Customer_108,Trichy,Fashion,Shoes,1,999.0,5,Cash,Delivered,949.05
+ORD10751,2025-06-20,CUST1125,Customer_156,Coimbatore,Books,Database Systems,1,4999.0,15,Debit Card,Delivered,4249.15
+ORD10752,2025-11-27,CUST1152,Customer_82,Trichy,Electronics,Tablet,3,45999.0,5,Credit Card,Shipped,131097.15
+ORD10753,2025-07-14,CUST1182,Customer_77,Chennai,Fashion,T-Shirt,1,45999.0,20,UPI,Shipped,36799.2
+ORD10754,2025-01-12,CUST1080,Customer_229,Hyderabad,Fashion,T-Shirt,4,4999.0,20,Cash,Delivered,15996.8
+ORD10755,2025-07-14,CUST1173,Customer_214,Coimbatore,Fashion,Shoes,5,199.0,10,Net Banking,Pending,895.5
+ORD10756,2025-10-10,CUST1151,Customer_204,Madurai,Fashion,Jacket,5,999.0,25,Cash,Pending,3746.25
+ORD10757,2025-07-01,CUST1074,Customer_2,Salem,Fashion,Jeans,5,499.0,10,Debit Card,Delivered,2245.5
+ORD10758,2025-11-01,CUST1025,Customer_127,Salem,Home,Mixer,2,199.0,0,Cash,Delivered,398.0
+ORD10759,2025-05-24,CUST1126,Customer_229,MADURAI,Electronics,Tablet,1,799.0,20,Net Banking,Delivered,639.2
+ORD10760,2025-11-12,CUST1114,Customer_135,Chennai,Home,Bedsheet,4,4999.0,10,UPI,Cancelled,17996.4
+ORD10761,2025-07-01,CUST1125,Customer_26,Madurai,Books,Data Science,2,499.0,5,Credit Card,Delivered,948.1
+ORD10762,2025-01-30,CUST1225,Customer_218,Bengaluru,Fashion,Shoes,3,45999.0,25,Debit Card,Delivered,103497.75
+ORD10763,2025-03-25,CUST1027,Customer_88,Hyderabad,Electronics,Mobile,4,299.0,25,Net Banking,Shipped,897.0
+ORD10764,2025-06-15,CUST1130,Customer_204,Hyderabad,Fashion,Jeans,4,12999.0,15,Debit Card,Delivered,44196.6
+ORD10765,2025-10-11,CUST1074,Customer_16,Chennai,Electronics,Laptop,4,45999.0,5,Cash,Delivered,174796.2
+ORD10766,2025-10-08,CUST1165,Customer_151,Coimbatore,Home,Bedsheet,5,999.0,15,Debit Card,Delivered,4245.75
+ORD10767,2025-04-06,CUST1188,Customer_168,Madurai,Electronics,Headphones,4,2499.0,10,Net Banking,Delivered,8996.4
+ORD10768,2025-09-23,CUST1077,Customer_188,Chennai,Books,Database Systems,1,299.0,0,Credit Card,Shipped,299.0
+ORD10769,2025-10-25,CUST1178,Customer_73,Hyderabad,Books,Database Systems,4,12999.0,5,Credit Card,Pending,49396.2
+ORD10770,2025-10-23,CUST1089,Customer_32,Coimbatore,Electronics,Laptop,5,12999.0,5,Debit Card,Delivered,61745.25
+ORD10771,2025-08-13,CUST1175,Customer_15,Madurai,Electronics,Laptop,4,799.0,5,UPI,Delivered,3036.2
+ORD10772,2025-11-29,CUST1020,Customer_229,0,Electronics,Smart Watch,3,799.0,15,Debit Card,Shipped,2037.45
+ORD10773,2025-12-27,CUST1053,Customer_141,Madurai,Electronics,Tablet,3,1499.0,10,Cash,Delivered,4047.3
+ORD10774,2025-02-11,CUST1183,Customer_5,Trichy,Books,Data Science,5,45999.0,5,Credit Card,Shipped,218495.25
+ORD10775,2025-10-30,CUST1102,Customer_203,Madurai,Fashion,Shoes,1,45999.0,5,Credit Card,Delivered,43699.05
+ORD10776,2025-09-03,CUST1221,Customer_74,Trichy,Electronics,Laptop,1,45999.0,25,Credit Card,Delivered,34499.25
+ORD10777,2025-07-27,CUST1058,Customer_52,Coimbatore,Electronics,Headphones,2,1499.0,0,UPI,Delivered,2998.0
+ORD10778,2025-08-25,CUST1071,Customer_77,Madurai,Books,Machine Learning,5,199.0,25,UPI,Delivered,746.25
+ORD10779,2025-01-22,CUST1178,Customer_169,Coimbatore,Books,Novel,4,12999.0,25,Net Banking,Delivered,38997.0
+ORD10780,2025-07-04,CUST1019,Customer_181,Coimbatore,Home,Cookware Set,5,299.0,0,Debit Card,Delivered,1495.0
+ORD10781,2025-08-30,CUST1111,Customer_110,Hyderabad,Electronics,Laptop,2,999.0,10,Debit Card,Delivered,1798.2
+ORD10782,2025-12-29,CUST1223,Customer_178,Chennai,Home,Bedsheet,5,12999.0,25,Cash,Delivered,48746.25
+ORD10783,2025-10-10,CUST1213,Customer_143,Coimbatore,Books,Python Basics,5,799.0,10,Credit Card,Delivered,3595.5
+ORD10784,2025-02-10,CUST1058,Customer_106,Coimbatore,Books,Data Science,2,499.0,25,UPI,Delivered,748.5
+ORD10785,2025-12-02,CUST1070,Customer_248,Hyderabad,Fashion,Jacket,1,2499.0,20,Cash,Delivered,1999.2
+ORD10786,2025-06-11,CUST1136,Customer_127,Hyderabad,Electronics,Mobile,4,1499.0,0,Cash,Delivered,5996.0
+ORD10787,2025-06-09,CUST1108,Customer_7,Madurai,Home,Mixer,2,4999.0,25,UPI,Delivered,7498.5
+ORD10788,2025-03-30,CUST1128,Customer_40,Hyderabad,Books,Python Basics,3,499.0,20,Debit Card,Shipped,1197.6
+ORD10789,2025-11-18,CUST1156,Customer_156,Madurai,Books,Database Systems,1,999.0,15,Credit Card,Cancelled,849.15
+ORD10790,2025-01-12,CUST1190,Customer_160,Salem,Home,Bedsheet,3,45999.0,20,0,Delivered,110397.6
+ORD10791,2025-03-14,CUST1199,Customer_99,Hyderabad,Fashion,Shoes,1,799.0,5,Cash,Delivered,759.05
+ORD10792,2025-03-17,CUST1055,Customer_143,Chennai,Books,Data Science,4,799.0,25,Credit Card,Delivered,2397.0
+ORD10793,2025-12-12,CUST1245,Customer_240,Coimbatore,Electronics,Smart Watch,4,799.0,20,Net Banking,Delivered,2556.8
+ORD10794,2025-07-20,CUST1195,Customer_228,Chennai,Books,Machine Learning,5,45999.0,10,Cash,Delivered,206995.5
+ORD10795,2025-01-10,CUST1034,Customer_85,Trichy,Electronics,Tablet,3,4999.0,15,Debit Card,Delivered,12747.45
+ORD10796,2025-12-18,CUST1122,Customer_198,Hyderabad,Home,Chair,1,1499.0,25,Debit Card,Shipped,1124.25
+ORD10797,2025-08-14,CUST1130,Customer_65,Coimbatore,Electronics,Mobile,4,499.0,5,Debit Card,Delivered,1896.2
+ORD10798,2025-06-25,CUST1245,Customer_132,Chennai,Home,Cookware Set,2,45999.0,20,UPI,Delivered,73598.4
+ORD10799,2025-10-03,CUST1236,Customer_11,Hyderabad,Electronics,Smart Watch,4,999.0,15,Cash,Delivered,3396.6
+ORD10800,2025-02-08,CUST1103,Customer_108,Hyderabad,Home,Cookware Set,2,1499.0,25,Credit Card,Shipped,2248.5
+ORD10801,2025-03-01,CUST1006,Customer_26,Salem,Electronics,Smart Watch,1,999.0,15,Debit Card,Delivered,849.15
+ORD10802,2025-03-07,CUST1026,Customer_189,Salem,Fashion,Handbag,4,1499.0,5,Debit Card,Cancelled,5696.2
+ORD10803,2025-11-17,CUST1000,Customer_165,Coimbatore,Electronics,Tablet,4,4999.0,20,UPI,Shipped,15996.8
+ORD10804,2025-05-04,CUST1218,Customer_151,0,Electronics,Laptop,1,2499.0,15,Credit Card,Delivered,2124.15
+ORD10805,2025-06-13,CUST1207,Customer_221,0,Fashion,Jeans,4,999.0,15,Cash,Delivered,3396.6
+ORD10806,2025-06-08,CUST1229,Customer_85,Salem,Books,Database Systems,2,45999.0,0,Net Banking,Delivered,91998.0
+ORD10807,2025-02-26,CUST1198,0,Trichy,Books,Database Systems,4,1499.0,15,UPI,Pending,5096.6
+ORD10808,2025-03-19,CUST1171,Customer_237,Chennai,Electronics,Headphones,3,799.0,0,Cash,Pending,2397.0
+ORD10809,2025-07-13,CUST1086,Customer_237,Salem,Fashion,Jeans,5,12999.0,20,Net Banking,Delivered,51996.0
+ORD10810,2025-10-12,CUST1040,0,Madurai,Electronics,Headphones,2,799.0,25,Debit Card,Cancelled,1198.5
+ORD10811,2025-01-15,CUST1122,Customer_219,Bengaluru,Home,Chair,3,199.0,25,Debit Card,Delivered,447.75
+ORD10812,2025-01-12,CUST1074,Customer_231,Bengaluru,Home,Bedsheet,1,2499.0,20,Credit Card,Delivered,1999.2
+ORD10813,2025-04-11,CUST1041,Customer_168,Salem,Electronics,Tablet,2,2499.0,20,Net Banking,Cancelled,3998.4
+ORD10814,2025-06-05,CUST1116,Customer_205,Chennai,Books,Database Systems,5,799.0,10,Debit Card,Pending,3595.5
+ORD10815,2025-12-06,CUST1160,Customer_151,HYDERABAD,Books,Python Basics,5,499.0,20,Debit Card,Delivered,1996.0
+ORD10816,2025-05-05,CUST1177,Customer_123,Chennai,Electronics,Headphones,1,4999.0,15,Credit Card,Shipped,4249.15
+ORD10817,2025-12-25,CUST1062,Customer_144,Coimbatore,Electronics,Smart Watch,1,999.0,25,Cash,Returned,749.25
+ORD10818,2025-10-07,CUST1227,Customer_222,Madurai,Home,Mixer,2,45999.0,5,Debit Card,Pending,87398.1
+ORD10819,2025-04-20,CUST1164,Customer_189,Chennai,Books,Machine Learning,4,2499.0,25,UPI,Pending,7497.0
+ORD10820,2025-11-30,CUST1232,Customer_68,Trichy,Electronics,Headphones,1,799.0,0,UPI,Pending,799.0
+ORD10821,2025-12-23,CUST1186,Customer_104,Madurai,Home,Mixer,4,799.0,25,Cash,Delivered,2397.0
+ORD10822,2025-05-26,CUST1126,Customer_80,Bengaluru,Books,Database Systems,3,4999.0,10,Net Banking,Pending,13497.3
+ORD10823,2025-08-04,CUST1208,Customer_159,Madurai,Fashion,Shoes,5,4999.0,20,credit card,Delivered,19996.0
+ORD10824,2025-06-11,CUST1226,Customer_53,Trichy,Home,Cookware Set,4,299.0,20,UPI,Cancelled,956.8
+ORD10825,2025-05-08,CUST1175,Customer_106,Salem,Books,Python Basics,5,299.0,25,UPI,Delivered,1121.25
+ORD10826,2025-11-10,CUST1132,Customer_153,Trichy,Books,Database Systems,4,499.0,5,Cash,Shipped,1896.2
+ORD10827,2025-11-28,CUST1047,Customer_44,Trichy,Home,Chair,3,499.0,5,0,Delivered,1422.15
+ORD10828,2025-05-30,CUST1223,Customer_140,Salem,Fashion,Jacket,1,199.0,10,Net Banking,Delivered,179.1
+ORD10829,2025-02-05,CUST1002,Customer_90,Salem,Home,Bedsheet,3,499.0,0,Cash,Delivered,1497.0
+ORD10830,2025-06-22,CUST1115,Customer_101,Salem,Books,Novel,1,1499.0,25,UPI,Returned,1124.25
+ORD10831,2025-01-22,CUST1174,Customer_240,0,Electronics,Tablet,1,4999.0,20,Credit Card,Returned,3999.2
+ORD10832,2025-07-25,CUST1189,Customer_97,Salem,Electronics,Headphones,5,45999.0,25,UPI,Delivered,172496.25
+ORD10833,2025-05-07,CUST1098,Customer_220,Trichy,Home,Cookware Set,3,1499.0,10,Net Banking,Returned,4047.3
+ORD10834,2025-12-02,CUST1115,Customer_9,Coimbatore,Books,Data Science,4,999.0,15,UPI,Pending,3396.6
+ORD10835,2025-12-22,CUST1013,Customer_12,COIMBATORE,Electronics,Laptop,3,799.0,15,Credit Card,Delivered,2037.45
+ORD10836,2025-08-05,CUST1190,Customer_69,Chennai,Books,Machine Learning,5,499.0,10,Debit Card,Delivered,2245.5
+ORD10837,2025-04-06,CUST1111,Customer_182,Coimbatore,Home,Chair,1,799.0,20,UPI,Cancelled,639.2
+ORD10838,2025-06-13,CUST1060,Customer_244,Bengaluru,Electronics,Mobile,5,2499.0,10,Cash,Delivered,11245.5
+ORD10839,2025-05-28,CUST1158,Customer_182,Coimbatore,Books,Machine Learning,2,199.0,20,Debit Card,Cancelled,318.4
+ORD10840,2025-01-18,CUST1094,Customer_28,Trichy,Electronics,Tablet,2,2499.0,5,Cash,Pending,4748.1
+ORD10841,2025-10-21,CUST1016,Customer_56,Salem,Home,Chair,4,199.0,10,Cash,Pending,716.4
+ORD10842,2025-07-14,CUST1123,Customer_99,Salem,Books,Novel,5,299.0,20,Cash,Shipped,1196.0
+ORD10843,2025-05-31,CUST1023,Customer_197,Hyderabad,Electronics,Mobile,4,799.0,10,UPI,Delivered,2876.4
+ORD10844,2025-12-31,CUST1115,Customer_226,Hyderabad,Home,Cookware Set,4,199.0,10,Net Banking,Delivered,716.4
+ORD10845,2025-05-03,CUST1150,Customer_110,Hyderabad,Electronics,Tablet,2,12999.0,20,Debit Card,Delivered,20798.4
+ORD10846,2025-07-06,CUST1081,Customer_226,Trichy,Electronics,Smart Watch,4,1499.0,20,Credit Card,Delivered,4796.8
+ORD10847,2025-05-29,CUST1049,Customer_77,Bengaluru,Fashion,Jeans,2,199.0,0,Net Banking,Delivered,398.0
+ORD10848,2025-04-14,CUST1245,Customer_103,Coimbatore,Fashion,Handbag,1,199.0,10,UPI,Shipped,179.1
+ORD10849,2025-08-31,CUST1205,Customer_106,Trichy,Home,Bedsheet,5,1499.0,15,Cash,Pending,6370.75
+ORD10850,2025-08-19,CUST1241,Customer_109,Chennai,Fashion,T-Shirt,4,799.0,10,Credit Card,Delivered,2876.4
+ORD10851,2025-07-25,CUST1078,Customer_112,Salem,Home,Mixer,2,799.0,10,Debit Card,Delivered,1438.2
+ORD10852,2025-07-17,CUST1078,Customer_58,Hyderabad,Fashion,T-Shirt,3,1499.0,20,Net Banking,Delivered,3597.6
+ORD10853,2025-12-03,CUST1069,Customer_78,Madurai,Electronics,Mobile,4,2499.0,10,Net Banking,Delivered,8996.4
+ORD10854,2025-03-28,CUST1026,Customer_75,Chennai,Home,Lamp,1,12999.0,25,Credit Card,Delivered,9749.25
+ORD10855,2025-05-22,CUST1014,Customer_42,Hyderabad,Home,Cookware Set,1,45999.0,10,UPI,Shipped,41399.1
+ORD10856,2025-11-13,CUST1049,Customer_166,Bengaluru,Electronics,Headphones,3,999.0,25,Debit Card,Delivered,2247.75
+ORD10857,2025-07-18,CUST1035,Customer_68,Chennai,Home,Bedsheet,2,12999.0,15,Credit Card,Shipped,22098.3
+ORD10858,2025-02-15,CUST1246,Customer_181,Trichy,Home,Chair,4,799.0,20,Cash,Delivered,2556.8
+ORD10859,2025-10-15,CUST1007,Customer_33,Coimbatore,Fashion,T-Shirt,2,45999.0,10,Debit Card,Cancelled,82798.2
+ORD10860,2025-01-15,CUST1078,Customer_71,Salem,Home,Chair,1,299.0,25,Net Banking,Pending,224.25
+ORD10861,2025-02-13,CUST1130,Customer_56,Bengaluru,Books,Novel,2,499.0,25,credit card,Returned,748.5
+ORD10862,2025-06-18,CUST1189,Customer_105,Bengaluru,Electronics,Smart Watch,1,199.0,25,Net Banking,Cancelled,149.25
+ORD10863,2025-11-06,CUST1046,Customer_200,Madurai,Fashion,Handbag,2,1499.0,5,Net Banking,Cancelled,2848.1
+ORD10864,2025-02-13,CUST1204,Customer_101,Chennai,Fashion,Handbag,3,1499.0,0,Net Banking,Pending,4497.0
+ORD10865,2025-04-08,CUST1104,Customer_51,Madurai,Books,Novel,5,199.0,15,UPI,Shipped,845.75
+ORD10866,2025-09-18,CUST1097,Customer_74,Coimbatore,Electronics,Smart Watch,3,499.0,10,Net Banking,Delivered,1347.3
+ORD10867,2025-04-19,CUST1215,Customer_171,Hyderabad,Electronics,Smart Watch,3,999.0,5,Cash,Delivered,2847.15
+ORD10868,2025-10-10,CUST1231,Customer_121,Coimbatore,Fashion,Jeans,5,499.0,10,Cash,Delivered,2245.5
+ORD10869,2025-12-09,CUST1095,Customer_143,Hyderabad,Home,Lamp,5,45999.0,10,Debit Card,Delivered,206995.5
+ORD10870,2025-04-14,CUST1188,Customer_166,Madurai,Fashion,Shoes,4,499.0,20,Net Banking,Delivered,1596.8
+ORD10871,2025-09-13,CUST1159,Customer_143,Salem,Electronics,Laptop,4,45999.0,20,Net Banking,Cancelled,147196.8
+ORD10872,2025-07-25,CUST1221,Customer_5,Coimbatore,Books,Novel,3,499.0,20,Credit Card,Returned,1197.6
+ORD10873,2025-12-01,CUST1115,0,Madurai,Fashion,T-Shirt,3,999.0,5,UPI,Delivered,2847.15
+ORD10874,2025-02-12,CUST1240,Customer_83,Chennai,Electronics,Mobile,1,999.0,10,Debit Card,Delivered,899.1
+ORD10875,2025-12-19,CUST1012,Customer_182,Madurai,Fashion,T-Shirt,1,799.0,0,Net Banking,Returned,799.0
+ORD10876,2025-09-02,CUST1000,Customer_51,Madurai,Home,Chair,4,199.0,15,Credit Card,Delivered,676.6
+ORD10877,2025-10-14,CUST1033,Customer_10,Trichy,Fashion,Shoes,4,999.0,20,UPI,Pending,3196.8
+ORD10878,2025-12-21,CUST1189,Customer_140,Coimbatore,Fashion,Jeans,1,45999.0,20,Debit Card,Delivered,36799.2
+ORD10879,2025-09-30,CUST1078,Customer_246,Salem,Electronics,Mobile,1,999.0,10,Debit Card,Shipped,899.1
+ORD10880,2025-03-24,CUST1235,Customer_4,Salem,Electronics,Tablet,2,799.0,10,Net Banking,Delivered,1438.2
+ORD10881,2025-04-20,CUST1077,Customer_95,Trichy,Electronics,Smart Watch,2,1499.0,5,Debit Card,Cancelled,2848.1
+ORD10882,2025-07-09,CUST1120,Customer_146,Hyderabad,Fashion,Jacket,1,45999.0,5,Credit Card,Delivered,43699.05
+ORD10883,2025-10-15,CUST1092,Customer_80,Bengaluru,Home,Bedsheet,2,799.0,20,Debit Card,Delivered,1278.4
+ORD10884,2025-09-08,CUST1097,Customer_232,Hyderabad,Books,Machine Learning,5,2499.0,10,Cash,Delivered,11245.5
+ORD10885,2025-07-31,CUST1081,Customer_36,Salem,Books,Novel,4,2499.0,0,Credit Card,Delivered,9996.0
+ORD10886,2025-10-18,CUST1245,Customer_25,Madurai,Electronics,Tablet,4,299.0,15,UPI,Returned,1016.6
+ORD10887,2025-05-13,CUST1198,Customer_215,Trichy,Electronics,Smart Watch,1,499.0,10,UPI,Pending,449.1
+ORD10888,2025-07-20,CUST1220,Customer_204,Chennai,Fashion,Handbag,3,199.0,10,Net Banking,Delivered,537.3
+ORD10889,2025-10-12,CUST1246,Customer_98,Coimbatore,Books,Machine Learning,1,4999.0,25,Net Banking,Delivered,3749.25
+ORD10890,2025-11-22,CUST1158,Customer_164,Coimbatore,Electronics,Laptop,2,12999.0,5,Cash,Delivered,24698.1
+ORD10891,2025-04-05,CUST1191,Customer_101,Coimbatore,Home,Bedsheet,3,799.0,15,UPI,Shipped,2037.45
+ORD10892,2025-10-05,CUST1152,Customer_195,Madurai,Home,Bedsheet,2,1499.0,20,UPI,Pending,2398.4
+ORD10893,2025-11-21,CUST1037,Customer_9,Chennai,Electronics,Mobile,5,12999.0,10,UPI,Delivered,58495.5
+ORD10894,2025-08-07,CUST1013,Customer_61,Trichy,Electronics,Mobile,2,1499.0,20,UPI,Shipped,2398.4
+ORD10895,2025-03-30,CUST1135,Customer_53,Trichy,Books,Data Science,5,12999.0,10,Debit Card,Shipped,58495.5
+ORD10896,2025-03-13,CUST1090,Customer_146,Coimbatore,Books,Data Science,5,799.0,20,Credit Card,Returned,3196.0
+ORD10897,2025-09-04,CUST1053,Customer_171,Chennai,Fashion,Handbag,2,4999.0,15,Credit Card,Cancelled,8498.3
+ORD10898,2025-05-09,CUST1129,Customer_163,Chennai,Books,Novel,2,12999.0,5,Cash,Pending,24698.1
+ORD10899,2025-07-31,CUST1208,Customer_63,Chennai,Home,Mixer,5,799.0,15,Debit Card,Shipped,3395.75
+ORD10900,2025-12-09,CUST1100,Customer_121,Salem,Home,Bedsheet,3,999.0,25,UPI,Delivered,2247.75
+ORD10901,2025-04-06,CUST1205,Customer_247,Salem,Electronics,Tablet,5,4999.0,0,UPI,Pending,24995.0
+ORD10902,2025-03-16,CUST1088,Customer_226,Coimbatore,Books,Python Basics,4,45999.0,5,Net Banking,Delivered,174796.2
+ORD10903,2025-02-23,CUST1055,Customer_105,CHENNAI,Fashion,Handbag,5,1499.0,15,Net Banking,Delivered,6370.75
+ORD10904,2025-12-10,CUST1093,Customer_206,Bengaluru,Home,Cookware Set,3,2499.0,25,Cash,Delivered,5622.75
+ORD10905,2025-02-23,CUST1092,Customer_4,Chennai,Home,Bedsheet,4,499.0,0,UPI,Pending,1996.0
+ORD10906,2025-08-06,CUST1083,0,Trichy,Fashion,Jacket,1,2499.0,25,Cash,Delivered,1874.25
+ORD10907,2025-01-16,CUST1084,Customer_169,Trichy,Fashion,Jeans,1,4999.0,10,Debit Card,Delivered,4499.1
+ORD10908,2025-04-09,CUST1188,Customer_173,Coimbatore,Home,Lamp,3,45999.0,10,Credit Card,Delivered,124197.3
+ORD10909,2025-01-20,CUST1244,Customer_178,Bengaluru,Home,Bedsheet,5,1499.0,20,UPI,Delivered,5996.0
+ORD10910,2025-02-15,CUST1021,Customer_207,Chennai,Fashion,Shoes,2,45999.0,5,Debit Card,Delivered,87398.1
+ORD10911,2025-07-12,CUST1034,Customer_28,HYDERABAD,Home,Bedsheet,3,12999.0,10,UPI,Pending,35097.3
+ORD10912,2025-02-27,CUST1228,Customer_170,Bengaluru,Electronics,Laptop,4,1499.0,25,Net Banking,Pending,4497.0
+ORD10913,2025-04-21,CUST1015,Customer_80,Coimbatore,Electronics,Smart Watch,4,12999.0,5,Cash,Delivered,49396.2
+ORD10914,2025-05-09,CUST1049,Customer_76,Trichy,Fashion,Jacket,1,799.0,10,Net Banking,Cancelled,719.1
+ORD10915,2025-12-03,CUST1121,Customer_116,Hyderabad,Books,Database Systems,4,4999.0,20,credit card,Pending,15996.8
+ORD10916,2025-07-13,CUST1127,Customer_69,Trichy,Fashion,Handbag,3,799.0,15,Net Banking,Delivered,2037.45
+ORD10917,2025-12-06,CUST1112,Customer_98,Salem,Fashion,Handbag,4,299.0,20,0,Shipped,956.8
+ORD10918,2025-11-22,CUST1170,Customer_234,Coimbatore,Books,Machine Learning,3,45999.0,0,Net Banking,Returned,137997.0
+ORD10919,2025-01-08,CUST1016,Customer_1,Coimbatore,Books,Novel,2,12999.0,10,UPI,Delivered,23398.2
+ORD10920,2025-01-29,CUST1079,Customer_167,Chennai,Books,Machine Learning,1,999.0,0,Credit Card,Delivered,999.0
+ORD10921,2025-04-22,CUST1185,Customer_96,Chennai,Electronics,Laptop,4,799.0,0,Net Banking,Returned,3196.0
+ORD10922,2025-06-10,CUST1246,Customer_218,Salem,Home,Cookware Set,3,299.0,25,Cash,Delivered,672.75
+ORD10923,2025-05-11,CUST1129,Customer_17,Hyderabad,Electronics,Headphones,5,199.0,5,Cash,Delivered,945.25
+ORD10924,2025-07-07,CUST1131,Customer_112,Madurai,Home,Bedsheet,1,2499.0,25,Cash,Delivered,1874.25
+ORD10925,2025-06-12,CUST1084,Customer_91,Bengaluru,Electronics,Laptop,2,1499.0,10,Net Banking,Delivered,2698.2
+ORD10926,2025-07-16,CUST1166,Customer_88,Madurai,Home,Chair,3,299.0,0,Net Banking,Pending,897.0
+ORD10927,2025-12-30,CUST1225,Customer_163,Madurai,Electronics,Smart Watch,2,4999.0,15,Net Banking,Delivered,8498.3
+ORD10928,2025-07-23,CUST1093,Customer_174,Coimbatore,Books,Data Science,2,799.0,0,UPI,Delivered,1598.0
+ORD10929,2025-07-31,CUST1133,Customer_170,BENGALURU,Fashion,Handbag,4,4999.0,15,Credit Card,Shipped,16996.6
+ORD10930,2025-04-19,CUST1080,Customer_246,Coimbatore,Electronics,Headphones,4,2499.0,25,Cash,Delivered,7497.0
+ORD10931,2025-10-03,CUST1230,Customer_167,Bengaluru,Home,Mixer,3,999.0,25,UPI,Delivered,2247.75
+ORD10932,2025-03-14,CUST1216,Customer_90,Trichy,Books,Python Basics,5,45999.0,5,Cash,Delivered,218495.25
+ORD10933,2025-06-16,CUST1068,Customer_49,Coimbatore,Electronics,Smart Watch,3,45999.0,0,UPI,Pending,137997.0
+ORD10934,2025-09-17,CUST1068,Customer_190,Coimbatore,Electronics,Mobile,5,4999.0,20,Net Banking,Delivered,19996.0
+ORD10935,2025-08-31,CUST1147,Customer_38,Coimbatore,Books,Novel,2,12999.0,25,Cash,Shipped,19498.5
+ORD10936,2025-10-02,CUST1191,Customer_151,Hyderabad,Electronics,Headphones,1,999.0,25,Net Banking,Delivered,749.25
+ORD10937,2025-04-12,CUST1015,Customer_150,Salem,Fashion,Jacket,3,45999.0,5,Cash,Delivered,131097.15
+ORD10938,2025-06-22,CUST1050,Customer_132,Coimbatore,Electronics,Laptop,3,999.0,15,Debit Card,Delivered,2547.45
+ORD10939,2025-06-20,CUST1104,Customer_177,Chennai,Fashion,T-Shirt,5,299.0,5,UPI,Delivered,1420.25
+ORD10940,2025-05-21,CUST1164,Customer_59,Chennai,Fashion,Handbag,2,999.0,0,Debit Card,Pending,1998.0
+ORD10941,2025-07-07,CUST1231,Customer_201,Bengaluru,Books,Database Systems,2,499.0,10,UPI,Delivered,898.2
+ORD10942,2025-03-27,CUST1200,Customer_68,Trichy,Electronics,Headphones,5,2499.0,10,Credit Card,Shipped,11245.5
+ORD10943,2025-02-21,CUST1196,0,Salem,Books,Data Science,2,45999.0,15,Cash,Delivered,78198.3
+ORD10944,2025-04-21,CUST1169,Customer_215,Hyderabad,Electronics,Smart Watch,4,999.0,25,Credit Card,Returned,2997.0
+ORD10945,2025-12-31,CUST1184,Customer_130,Bengaluru,Electronics,Headphones,1,0.0,15,Credit Card,Shipped,4249.15
+ORD10946,2025-12-08,CUST1065,Customer_49,Chennai,Home,Cookware Set,3,199.0,25,UPI,Shipped,447.75
+ORD10947,2025-02-12,CUST1008,Customer_216,Salem,Electronics,Smart Watch,1,499.0,25,Debit Card,Delivered,374.25
+ORD10948,2025-07-30,CUST1106,Customer_232,Salem,Books,Database Systems,3,499.0,10,Net Banking,Delivered,1347.3
+ORD10949,2025-07-19,CUST1099,Customer_247,Trichy,Fashion,Jacket,4,12999.0,15,UPI,Delivered,44196.6
+ORD10950,2025-10-25,CUST1085,Customer_126,Salem,Electronics,Mobile,2,999.0,5,Net Banking,Cancelled,1898.1
+ORD10951,2025-12-12,CUST1063,Customer_223,Coimbatore,Home,Bedsheet,5,12999.0,25,Credit Card,Delivered,48746.25
+ORD10952,2025-08-28,CUST1213,Customer_239,Salem,Books,Novel,4,12999.0,20,Net Banking,Shipped,41596.8
+ORD10953,2025-04-25,CUST1021,Customer_159,Trichy,Electronics,Laptop,1,199.0,20,Debit Card,Shipped,159.2
+ORD10954,2025-01-26,CUST1161,Customer_111,Bengaluru,Books,Python Basics,5,299.0,5,UPI,Delivered,1420.25
+ORD10955,2025-10-26,CUST1182,Customer_168,Trichy,Home,Lamp,2,999.0,20,Debit Card,Shipped,1598.4
+ORD10956,2025-03-18,CUST1156,Customer_48,Hyderabad,Home,Lamp,4,799.0,0,Debit Card,Shipped,3196.0
+ORD10957,2025-05-17,CUST1165,Customer_51,Trichy,Books,Novel,5,45999.0,25,UPI,Shipped,172496.25
+ORD10958,2025-01-20,CUST1109,Customer_43,Chennai,Electronics,Laptop,4,12999.0,5,Debit Card,Delivered,49396.2
+ORD10959,2025-07-30,CUST1096,Customer_98,Coimbatore,Fashion,T-Shirt,4,2499.0,15,Cash,Delivered,8496.6
+ORD10960,2025-08-28,CUST1017,Customer_183,Chennai,Home,Lamp,2,1499.0,25,Cash,Delivered,2248.5
+ORD10961,2025-02-08,CUST1070,Customer_216,Bengaluru,Electronics,Tablet,3,2499.0,5,Cash,Pending,7122.15
+ORD10962,2025-09-25,CUST1192,Customer_177,Madurai,Electronics,Tablet,5,199.0,10,Net Banking,Delivered,895.5
+ORD10963,2025-07-26,CUST1126,Customer_124,Bengaluru,Fashion,Jeans,2,199.0,15,Debit Card,Delivered,338.3
+ORD10964,2025-09-24,CUST1096,Customer_218,Coimbatore,Home,Bedsheet,4,4999.0,10,UPI,Returned,17996.4
+ORD10965,2025-06-03,CUST1000,Customer_80,Salem,Home,Cookware Set,2,299.0,25,UPI,Delivered,448.5
+ORD10966,2025-02-11,CUST1215,Customer_185,Trichy,Electronics,Laptop,3,45999.0,15,Net Banking,Pending,117297.45
+ORD10967,2025-01-11,CUST1131,0,Madurai,Electronics,Tablet,5,12999.0,20,UPI,Returned,51996.0
+ORD10968,2025-10-21,CUST1003,Customer_205,Coimbatore,Fashion,Jeans,3,2499.0,5,Cash,Cancelled,7122.15
+ORD10969,2025-04-08,CUST1124,Customer_143,Chennai,Fashion,Jeans,1,1499.0,25,Debit Card,Pending,1124.25
+ORD10970,2025-10-02,CUST1081,Customer_27,Trichy,Home,Bedsheet,5,199.0,0,UPI,Delivered,995.0
+ORD10971,2025-08-18,CUST1026,Customer_196,Bengaluru,Books,Database Systems,3,199.0,15,UPI,Delivered,507.45
+ORD10972,2025-08-08,CUST1170,Customer_208,Chennai,Home,Mixer,4,299.0,15,Credit Card,Shipped,1016.6
+ORD10973,2025-03-06,CUST1058,Customer_192,Coimbatore,Electronics,Laptop,5,1499.0,25,Credit Card,Delivered,5621.25
+ORD10974,2025-12-21,CUST1031,Customer_222,Coimbatore,Home,Lamp,5,1499.0,25,Credit Card,Delivered,5621.25
+ORD10975,2025-08-20,CUST1160,Customer_236,Bengaluru,Books,Python Basics,2,299.0,10,Debit Card,Pending,538.2
+ORD10976,2025-11-24,CUST1027,Customer_158,Madurai,Fashion,Shoes,4,199.0,20,Cash,Delivered,636.8
+ORD10977,2025-02-21,CUST1105,Customer_164,BENGALURU,Books,Machine Learning,1,45999.0,10,Cash,Cancelled,41399.1
+ORD10978,2025-09-20,CUST1104,Customer_195,Salem,Books,Python Basics,3,999.0,10,Cash,Pending,2697.3
+ORD10979,2025-09-24,CUST1182,Customer_214,Chennai,Books,Python Basics,2,999.0,20,Debit Card,Pending,1598.4
+ORD10980,2025-12-25,CUST1227,Customer_113,Madurai,Fashion,Jacket,3,299.0,0,Debit Card,Pending,897.0
+ORD10981,2025-11-13,CUST1187,Customer_86,Trichy,Books,Python Basics,1,1499.0,10,Credit Card,Cancelled,1349.1
+ORD10982,2025-11-20,CUST1069,Customer_114,Hyderabad,Books,Novel,1,12999.0,10,UPI,Pending,11699.1
+ORD10983,2025-06-03,CUST1061,Customer_249,Salem,Books,Novel,5,299.0,15,Net Banking,Delivered,1270.75
+ORD10984,2025-12-24,CUST1207,Customer_242,Madurai,Electronics,Laptop,1,45999.0,20,Net Banking,Delivered,36799.2
+ORD10985,2025-05-20,CUST1033,Customer_247,Hyderabad,Books,Data Science,3,299.0,5,UPI,Cancelled,852.15
+ORD10986,2025-02-20,CUST1086,0,Hyderabad,Fashion,Jeans,4,499.0,0,Credit Card,Pending,1996.0
+ORD10987,2025-04-27,CUST1113,Customer_49,Chennai,Books,Novel,4,2499.0,0,UPI,Delivered,9996.0
+ORD10988,2025-02-15,CUST1105,Customer_76,Coimbatore,Books,Python Basics,5,1499.0,20,UPI,Delivered,5996.0
+ORD10989,2025-11-05,CUST1215,Customer_55,Trichy,Fashion,Jeans,3,4999.0,25,Net Banking,Shipped,11247.75
+ORD10990,2025-03-29,CUST1055,Customer_213,Bengaluru,Books,Python Basics,3,4999.0,25,Credit Card,Delivered,11247.75
+ORD10991,2025-07-27,CUST1112,Customer_56,Chennai,Fashion,T-Shirt,1,1499.0,15,Debit Card,Cancelled,1274.15
+ORD10992,2025-09-26,CUST1012,Customer_196,Salem,Books,Python Basics,3,45999.0,15,Net Banking,Returned,117297.45
+ORD10993,2025-03-30,CUST1183,Customer_95,Hyderabad,Fashion,Handbag,2,499.0,20,Debit Card,Delivered,798.4
+ORD10994,2025-04-28,CUST1017,Customer_44,Salem,Books,Python Basics,1,499.0,15,Credit Card,Shipped,424.15
+ORD10995,2025-02-23,CUST1181,Customer_159,Hyderabad,Books,Database Systems,2,199.0,0,UPI,Delivered,398.0
+ORD10996,2025-04-26,CUST1204,Customer_186,Coimbatore,Electronics,Smart Watch,5,2499.0,0,Cash,Shipped,12495.0
+ORD10997,2025-04-28,CUST1112,Customer_87,Coimbatore,Electronics,Mobile,4,999.0,5,Cash,Delivered,3796.2
+ORD10998,2025-09-17,CUST1228,Customer_246,Trichy,Books,Data Science,5,799.0,25,Credit Card,Shipped,2996.25
+ORD10999,2025-03-16,CUST1170,Customer_181,Bengaluru,Books,Data Science,4,45999.0,20,Cash,Delivered,147196.8
+ORD11000,2025-11-01,CUST1038,Customer_84,Trichy,Home,Chair,5,799.0,10,Debit Card,Delivered,3595.5
