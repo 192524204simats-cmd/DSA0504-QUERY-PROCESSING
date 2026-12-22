@@ -1,0 +1,23 @@
+import pandas as pd
+
+# Create sales dataset
+data = {
+    "Product": ["Laptop", "Mobile", "Tablet", "Laptop", "Mobile"],
+    "Quantity": [2, 3, 4, 1, 5],
+    "Price": [50000, 15000, 20000, 50000, 15000]
+}
+
+# Create DataFrame
+df = pd.DataFrame(data)
+
+# Display first 5 records
+print("First 5 Records:")
+print(df.head())
+
+# Check missing values
+print("\nMissing Values:")
+print(df.isnull().sum())
+
+# Display statistical summary
+print("\nStatistical Summary:")
+print(df.describe())
